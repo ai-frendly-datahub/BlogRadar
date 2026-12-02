@@ -1,12 +1,12 @@
 {
   "category": "techblog",
-  "generated_at": "2026-12-01T17:02:54.200217+00:00",
+  "generated_at": "2026-12-02T22:25:45.470977+00:00",
   "scope_note": "Blog and community mention volume is separated from operational adoption signals. Current repository/package/github/skill rows are article-level proxies until API-backed sources are activated.",
   "summary": {
     "total_sources": 83,
     "tracked_sources": 8,
-    "fresh_sources": 5,
-    "stale_sources": 2,
+    "fresh_sources": 6,
+    "stale_sources": 1,
     "missing_sources": 1,
     "missing_event_sources": 0,
     "unknown_event_date_sources": 0,
@@ -15,19 +15,19 @@
     "rate_limited_sources": 0,
     "robots_disallowed_sources": 8,
     "collection_error_count": 10,
-    "repository_release_events": 96,
+    "repository_release_events": 115,
     "package_download_events": 0,
     "github_activity_events": 0,
     "skill_demand_events": 0,
-    "operational_adoption_event_count": 96,
-    "authoritative_event_count": 96,
+    "operational_adoption_event_count": 115,
+    "authoritative_event_count": 115,
     "community_event_count": 0,
-    "repository_canonical_key_present_count": 10,
+    "repository_canonical_key_present_count": 17,
     "package_canonical_key_present_count": 0,
-    "technology_proxy_key_count": 86,
+    "technology_proxy_key_count": 98,
     "missing_canonical_key_count": 0,
-    "event_required_field_gap_count": 160,
-    "tracked_source_gap_count": 3,
+    "event_required_field_gap_count": 187,
+    "tracked_source_gap_count": 2,
     "source_backlog_candidate_count": 4,
     "missing_event_model_count": 3,
     "daily_review_item_count": 50
@@ -229,7 +229,7 @@
       "freshness_sla_days": null,
       "status": "not_tracked",
       "collection_status": "ok",
-      "article_count": 1,
+      "article_count": 0,
       "window_residual_count": 0,
       "event_count": 0,
       "latest_event_at": null,
@@ -709,7 +709,7 @@
       "freshness_sla_days": null,
       "status": "not_tracked",
       "collection_status": "ok",
-      "article_count": 21,
+      "article_count": 23,
       "window_residual_count": 0,
       "event_count": 0,
       "latest_event_at": null,
@@ -739,7 +739,7 @@
       "freshness_sla_days": null,
       "status": "not_tracked",
       "collection_status": "ok",
-      "article_count": 10,
+      "article_count": 8,
       "window_residual_count": 0,
       "event_count": 0,
       "latest_event_at": null,
@@ -769,7 +769,7 @@
       "freshness_sla_days": null,
       "status": "not_tracked",
       "collection_status": "ok",
-      "article_count": 4,
+      "article_count": 3,
       "window_residual_count": 0,
       "event_count": 0,
       "latest_event_at": null,
@@ -894,14 +894,17 @@
       "freshness_sla_days": 14,
       "status": "fresh",
       "collection_status": "ok",
-      "article_count": 1,
+      "article_count": 8,
       "window_residual_count": 0,
-      "event_count": 1,
-      "latest_event_at": "2026-11-17T18:20:40+00:00",
-      "age_days": 13.95,
-      "latest_title": "Building the Agent Host Protocol for sessions that continue across devices",
-      "latest_url": "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices",
-      "latest_domain": [],
+      "event_count": 8,
+      "latest_event_at": "2026-12-02T18:30:34+00:00",
+      "age_days": 0.16,
+      "latest_title": "How do you build securely when AI is writing more of the code?",
+      "latest_url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+      "latest_domain": [
+        "ai",
+        "security"
+      ],
       "latest_language": [],
       "latest_framework": [],
       "latest_topic": [],
@@ -914,9 +917,8 @@
         "repository_release",
         "vendor_platform"
       ],
-      "latest_canonical_key": "technology:vendor-platform:github",
+      "latest_canonical_key": "repository:github.com:security:application-security",
       "latest_required_field_gaps": [
-        "repository",
         "release_tag"
       ],
       "errors": []
@@ -943,11 +945,14 @@
       "article_count": 14,
       "window_residual_count": 0,
       "event_count": 14,
-      "latest_event_at": "2026-12-01T01:04:14+00:00",
-      "age_days": 0.67,
-      "latest_title": "Post-quantum cryptography is still safe",
-      "latest_url": "https://blog.cloudflare.com/pq-is-still-safe",
-      "latest_domain": [],
+      "latest_event_at": "2026-12-02T14:00:00+00:00",
+      "age_days": 0.35,
+      "latest_title": "Varlock is joining Cloudflare",
+      "latest_url": "https://blog.cloudflare.com/varlock-joins-cloudflare",
+      "latest_domain": [
+        "ai",
+        "security"
+      ],
       "latest_language": [],
       "latest_framework": [],
       "latest_topic": [],
@@ -982,7 +987,7 @@
       "freshness_sla_days": null,
       "status": "not_tracked",
       "collection_status": "ok",
-      "article_count": 13,
+      "article_count": 12,
       "window_residual_count": 0,
       "event_count": 0,
       "latest_event_at": null,
@@ -1132,7 +1137,7 @@
       "freshness_sla_days": null,
       "status": "not_tracked",
       "collection_status": "ok",
-      "article_count": 6,
+      "article_count": 7,
       "window_residual_count": 0,
       "event_count": 0,
       "latest_event_at": null,
@@ -1167,18 +1172,19 @@
       "freshness_sla_days": 3,
       "status": "fresh",
       "collection_status": "ok",
-      "article_count": 37,
+      "article_count": 46,
       "window_residual_count": 0,
-      "event_count": 37,
-      "latest_event_at": "2026-11-30T21:03:00+00:00",
-      "age_days": 0.83,
-      "latest_title": "Bring your own backend for Vercel Board",
-      "latest_url": "https://vercel.com/changelog/bring-your-own-backend-for-vercel-board",
+      "event_count": 46,
+      "latest_event_at": "2026-12-02T17:46:00+00:00",
+      "age_days": 0.19,
+      "latest_title": "Vercel MCP can now run AI Gateway models",
+      "latest_url": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
       "latest_domain": [
-        "backend"
+        "ai"
       ],
       "latest_language": [],
       "latest_framework": [
+        "claude",
         "api"
       ],
       "latest_topic": [],
@@ -1191,8 +1197,11 @@
         "rollout",
         "vendor_platform"
       ],
-      "latest_canonical_key": "repository:github.com:vercel:board",
-      "latest_required_field_gaps": [],
+      "latest_canonical_key": "technology:javascript:vercel",
+      "latest_required_field_gaps": [
+        "repository",
+        "release_tag"
+      ],
       "errors": []
     },
     {
@@ -1209,7 +1218,7 @@
       "freshness_sla_days": null,
       "status": "not_tracked",
       "collection_status": "ok",
-      "article_count": 6,
+      "article_count": 7,
       "window_residual_count": 0,
       "event_count": 0,
       "latest_event_at": null,
@@ -1248,7 +1257,7 @@
       "window_residual_count": 0,
       "event_count": 5,
       "latest_event_at": "2026-11-23T19:00:00+00:00",
-      "age_days": 7.92,
+      "age_days": 9.14,
       "latest_title": "Terraform introduces tfpolicy support for Stacks, SCIM support, and more",
       "latest_url": "https://www.hashicorp.com/blog/terraform-introduces-tfpolicy-support-for-stacks-scim-support-and-more",
       "latest_domain": [
@@ -1350,7 +1359,7 @@
       "freshness_sla_days": null,
       "status": "not_tracked",
       "collection_status": "ok",
-      "article_count": 2,
+      "article_count": 3,
       "window_residual_count": 0,
       "event_count": 0,
       "latest_event_at": null,
@@ -1380,7 +1389,7 @@
       "freshness_sla_days": null,
       "status": "not_tracked",
       "collection_status": "ok",
-      "article_count": 25,
+      "article_count": 24,
       "window_residual_count": 0,
       "event_count": 0,
       "latest_event_at": null,
@@ -1410,7 +1419,7 @@
       "freshness_sla_days": null,
       "status": "not_tracked",
       "collection_status": "ok",
-      "article_count": 5,
+      "article_count": 4,
       "window_residual_count": 0,
       "event_count": 0,
       "latest_event_at": null,
@@ -1443,27 +1452,32 @@
       "tracked": true,
       "event_model": "repository_release",
       "freshness_sla_days": 3,
-      "status": "stale",
+      "status": "fresh",
       "collection_status": "ok",
-      "article_count": 2,
+      "article_count": 3,
       "window_residual_count": 0,
-      "event_count": 2,
-      "latest_event_at": "2026-11-23T16:00:00+00:00",
-      "age_days": 8.04,
-      "latest_title": "Kubernetes v1.38 Sneak Peek",
-      "latest_url": "https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek",
+      "event_count": 3,
+      "latest_event_at": "2026-12-01T18:00:00+00:00",
+      "age_days": 1.18,
+      "latest_title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
+      "latest_url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention",
       "latest_domain": [
+        "ai",
         "kubernetes"
       ],
-      "latest_language": [],
+      "latest_language": [
+        "go"
+      ],
       "latest_framework": [
+        "docker",
         "kubernetes",
         "k8s",
-        "api"
+        "api",
+        "prometheus"
       ],
       "latest_topic": [
-        "architecture",
-        "migration"
+        "performance",
+        "open source"
       ],
       "latest_source_signal": [
         "authoritative_tech_source",
@@ -1475,7 +1489,7 @@
         "release_note",
         "repository_release"
       ],
-      "latest_canonical_key": "repository:github.com:kubernetes:kubernetes",
+      "latest_canonical_key": "repository:github.com:abiosoft:colima",
       "latest_required_field_gaps": [],
       "errors": []
     },
@@ -1563,11 +1577,11 @@
       "freshness_sla_days": 21,
       "status": "fresh",
       "collection_status": "ok",
-      "article_count": 3,
+      "article_count": 2,
       "window_residual_count": 0,
-      "event_count": 3,
+      "event_count": 2,
       "latest_event_at": "2026-11-27T00:00:00+00:00",
-      "age_days": 4.71,
+      "age_days": 5.93,
       "latest_title": "Announcing Rust 1.100.1",
       "latest_url": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1",
       "latest_domain": [],
@@ -1606,7 +1620,7 @@
       "freshness_sla_days": null,
       "status": "not_tracked",
       "collection_status": "ok",
-      "article_count": 10,
+      "article_count": 11,
       "window_residual_count": 0,
       "event_count": 0,
       "latest_event_at": null,
@@ -1666,7 +1680,7 @@
       "freshness_sla_days": null,
       "status": "not_tracked",
       "collection_status": "ok",
-      "article_count": 66,
+      "article_count": 60,
       "window_residual_count": 0,
       "event_count": 0,
       "latest_event_at": null,
@@ -1696,7 +1710,7 @@
       "freshness_sla_days": null,
       "status": "not_tracked",
       "collection_status": "ok",
-      "article_count": 84,
+      "article_count": 87,
       "window_residual_count": 0,
       "event_count": 0,
       "latest_event_at": null,
@@ -1726,7 +1740,7 @@
       "freshness_sla_days": null,
       "status": "not_tracked",
       "collection_status": "ok",
-      "article_count": 61,
+      "article_count": 70,
       "window_residual_count": 0,
       "event_count": 0,
       "latest_event_at": null,
@@ -1756,7 +1770,7 @@
       "freshness_sla_days": null,
       "status": "not_tracked",
       "collection_status": "ok",
-      "article_count": 46,
+      "article_count": 48,
       "window_residual_count": 0,
       "event_count": 0,
       "latest_event_at": null,
@@ -1816,7 +1830,7 @@
       "freshness_sla_days": null,
       "status": "not_tracked",
       "collection_status": "ok",
-      "article_count": 8,
+      "article_count": 9,
       "window_residual_count": 0,
       "event_count": 0,
       "latest_event_at": null,
@@ -1846,7 +1860,7 @@
       "freshness_sla_days": null,
       "status": "not_tracked",
       "collection_status": "ok",
-      "article_count": 13,
+      "article_count": 11,
       "window_residual_count": 0,
       "event_count": 0,
       "latest_event_at": null,
@@ -1941,20 +1955,16 @@
       "freshness_sla_days": 3,
       "status": "fresh",
       "collection_status": "ok",
-      "article_count": 34,
+      "article_count": 37,
       "window_residual_count": 0,
-      "event_count": 34,
-      "latest_event_at": "2026-12-01T16:30:00+00:00",
-      "age_days": 0.02,
-      "latest_title": "OpenAI and AWS expand partnership at re:Invent",
-      "latest_url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "latest_domain": [
-        "ai"
-      ],
+      "event_count": 37,
+      "latest_event_at": "2026-12-02T20:00:00+00:00",
+      "age_days": 0.1,
+      "latest_title": "The demand for frontier intelligence",
+      "latest_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "latest_domain": [],
       "latest_language": [],
-      "latest_framework": [
-        "aws"
-      ],
+      "latest_framework": [],
       "latest_topic": [],
       "latest_source_signal": [
         "api_update",
@@ -1987,7 +1997,7 @@
       "freshness_sla_days": null,
       "status": "not_tracked",
       "collection_status": "ok",
-      "article_count": 1,
+      "article_count": 2,
       "window_residual_count": 0,
       "event_count": 0,
       "latest_event_at": null,
@@ -2603,7 +2613,7 @@
       "freshness_sla_days": null,
       "status": "not_tracked",
       "collection_status": "ok",
-      "article_count": 14,
+      "article_count": 13,
       "window_residual_count": 0,
       "event_count": 0,
       "latest_event_at": null,
@@ -2633,7 +2643,7 @@
       "freshness_sla_days": null,
       "status": "not_tracked",
       "collection_status": "ok",
-      "article_count": 27,
+      "article_count": 26,
       "window_residual_count": 0,
       "event_count": 0,
       "latest_event_at": null,
@@ -2687,6 +2697,554 @@
       "trust_tier": "T1_authoritative",
       "producer_role": "model_platform",
       "event_model": "repository_release",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "event_at": "2026-12-02T20:00:00+00:00",
+      "event_key": "repository_release:openai-news:f2921a416040:2026-12-02",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "openai",
+      "ecosystem": "ai",
+      "domain": [],
+      "language": [],
+      "framework": [],
+      "topic": [],
+      "source_signal": [
+        "api_update",
+        "authoritative_tech_source",
+        "developer_adoption",
+        "model_platform",
+        "model_release",
+        "release",
+        "repository_release",
+        "rollout"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:ai:openai",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "source": "GitHub Blog Engineering",
+      "source_type": "rss",
+      "trust_tier": "T1_authoritative",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+      "source_url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+      "event_at": "2026-12-02T18:30:34+00:00",
+      "event_key": "repository_release:github-blog-engineering:0bc637d93d75:2026-12-02",
+      "repository": "github.com/security/application-security",
+      "repository_host": "github.com",
+      "repository_owner": "security",
+      "repository_name": "application-security",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "github",
+      "ecosystem": "vendor-platform",
+      "domain": [
+        "ai",
+        "security"
+      ],
+      "language": [],
+      "framework": [],
+      "topic": [],
+      "source_signal": [
+        "changelog",
+        "developer_adoption",
+        "engineering_blog",
+        "platform_update",
+        "release",
+        "repository_release",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "repository:github.com:security:application-security",
+      "canonical_key_status": "complete",
+      "required_field_gaps": [
+        "release_tag"
+      ]
+    },
+    {
+      "source": "Vercel Blog",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "Vercel MCP can now run AI Gateway models",
+      "url": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
+      "source_url": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
+      "event_at": "2026-12-02T17:46:00+00:00",
+      "event_key": "repository_release:vercel-blog:3a585d075c6b:2026-12-02",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "vercel",
+      "ecosystem": "javascript",
+      "domain": [
+        "ai"
+      ],
+      "language": [],
+      "framework": [
+        "claude",
+        "api"
+      ],
+      "topic": [],
+      "source_signal": [
+        "framework_adoption",
+        "migration",
+        "product_update",
+        "release",
+        "repository_release",
+        "rollout",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:javascript:vercel",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "source": "Cloudflare Blog",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "Varlock is joining Cloudflare",
+      "url": "https://blog.cloudflare.com/varlock-joins-cloudflare",
+      "source_url": "https://blog.cloudflare.com/varlock-joins-cloudflare",
+      "event_at": "2026-12-02T14:00:00+00:00",
+      "event_key": "repository_release:cloudflare-blog:e23951d3f971:2026-12-02",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "cloudflare",
+      "ecosystem": "cloud",
+      "domain": [
+        "ai",
+        "security"
+      ],
+      "language": [],
+      "framework": [],
+      "topic": [],
+      "source_signal": [
+        "authoritative_tech_source",
+        "deprecation",
+        "migration",
+        "platform_update",
+        "product_update",
+        "repository_release",
+        "rollout",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:cloud:cloudflare",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "trust_tier": "T1_authoritative",
+      "producer_role": "model_platform",
+      "event_model": "repository_release",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "source_url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "event_at": "2026-12-02T01:05:00+00:00",
+      "event_key": "repository_release:openai-news:a7ba952ed867:2026-12-02",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "openai",
+      "ecosystem": "ai",
+      "domain": [],
+      "language": [],
+      "framework": [],
+      "topic": [],
+      "source_signal": [
+        "api_update",
+        "authoritative_tech_source",
+        "developer_adoption",
+        "model_platform",
+        "model_release",
+        "release",
+        "repository_release",
+        "rollout"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:ai:openai",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "source": "Vercel Blog",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "SubQ Savant 1.4 now available on AI Gateway",
+      "url": "https://vercel.com/changelog/subq-savant-1-4-now-available-on-ai-gateway",
+      "source_url": "https://vercel.com/changelog/subq-savant-1-4-now-available-on-ai-gateway",
+      "event_at": "2026-12-02T00:00:00+00:00",
+      "event_key": "repository_release:vercel-blog:633efbe9ce2b:2026-12-02",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "1.4",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "vercel",
+      "ecosystem": "javascript",
+      "domain": [
+        "platform",
+        "ai"
+      ],
+      "language": [
+        "go"
+      ],
+      "framework": [
+        "claude",
+        "api"
+      ],
+      "topic": [
+        "performance",
+        "caching"
+      ],
+      "source_signal": [
+        "framework_adoption",
+        "migration",
+        "product_update",
+        "release",
+        "repository_release",
+        "rollout",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:javascript:vercel",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository"
+      ]
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "trust_tier": "T1_authoritative",
+      "producer_role": "model_platform",
+      "event_model": "repository_release",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "event_at": "2026-12-02T00:00:00+00:00",
+      "event_key": "repository_release:openai-news:472e764eb88a:2026-12-02",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "openai",
+      "ecosystem": "ai",
+      "domain": [],
+      "language": [],
+      "framework": [],
+      "topic": [],
+      "source_signal": [
+        "api_update",
+        "authoritative_tech_source",
+        "developer_adoption",
+        "model_platform",
+        "model_release",
+        "release",
+        "repository_release",
+        "rollout"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:ai:openai",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "source": "Vercel Blog",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "Fish Audio S3 Pro and Transcribe 2 Pro now available on AI Gateway for free",
+      "url": "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free",
+      "source_url": "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free",
+      "event_at": "2026-12-02T00:00:00+00:00",
+      "event_key": "repository_release:vercel-blog:51dde06e2286:2026-12-02",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "vercel",
+      "ecosystem": "javascript",
+      "domain": [
+        "ai"
+      ],
+      "language": [
+        "go"
+      ],
+      "framework": [],
+      "topic": [],
+      "source_signal": [
+        "framework_adoption",
+        "migration",
+        "product_update",
+        "release",
+        "repository_release",
+        "rollout",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:javascript:vercel",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "source": "Vercel Blog",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "Vercel CI now supports public GitHub repositories",
+      "url": "https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories",
+      "source_url": "https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories",
+      "event_at": "2026-12-01T20:13:00+00:00",
+      "event_key": "repository_release:vercel-blog:9facc2ff019b:2026-12-01",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "vercel",
+      "ecosystem": "javascript",
+      "domain": [],
+      "language": [],
+      "framework": [],
+      "topic": [],
+      "source_signal": [
+        "framework_adoption",
+        "migration",
+        "product_update",
+        "release",
+        "repository_release",
+        "rollout",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:javascript:vercel",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "source": "Vercel Blog",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "Streamlined domain setup and overview page",
+      "url": "https://vercel.com/changelog/new-domain-pages-for-setup-traffic-and-dns",
+      "source_url": "https://vercel.com/changelog/new-domain-pages-for-setup-traffic-and-dns",
+      "event_at": "2026-12-01T19:24:00+00:00",
+      "event_key": "repository_release:vercel-blog:ad221e650359:2026-12-01",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "vercel",
+      "ecosystem": "javascript",
+      "domain": [],
+      "language": [
+        "go"
+      ],
+      "framework": [],
+      "topic": [],
+      "source_signal": [
+        "framework_adoption",
+        "migration",
+        "product_update",
+        "release",
+        "repository_release",
+        "rollout",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:javascript:vercel",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "source": "Kubernetes Blog",
+      "source_type": "rss",
+      "trust_tier": "T1_authoritative",
+      "producer_role": "open_source_maintainer",
+      "event_model": "repository_release",
+      "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
+      "url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention",
+      "source_url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention",
+      "event_at": "2026-12-01T18:00:00+00:00",
+      "event_key": "repository_release:kubernetes-blog:4a9de01c0fe1:2026-12-01",
+      "repository": "github.com/abiosoft/colima",
+      "repository_host": "github.com",
+      "repository_owner": "abiosoft",
+      "repository_name": "colima",
+      "release_tag": "v1.36",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "kubernetes",
+      "ecosystem": "cloud-native",
+      "domain": [
+        "ai",
+        "kubernetes"
+      ],
+      "language": [
+        "go"
+      ],
+      "framework": [
+        "docker",
+        "kubernetes",
+        "k8s",
+        "api",
+        "prometheus"
+      ],
+      "topic": [
+        "performance",
+        "open source"
+      ],
+      "source_signal": [
+        "authoritative_tech_source",
+        "changelog",
+        "deprecation",
+        "migration",
+        "open_source_maintainer",
+        "release",
+        "release_note",
+        "repository_release"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "repository:github.com:abiosoft:colima",
+      "canonical_key_status": "complete",
+      "required_field_gaps": []
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "trust_tier": "T1_authoritative",
+      "producer_role": "model_platform",
+      "event_model": "repository_release",
       "title": "OpenAI and AWS expand partnership at re:Invent",
       "url": "https://openai.com/index/openai-aws-reinvent-2026",
       "source_url": "https://openai.com/index/openai-aws-reinvent-2026",
@@ -2730,6 +3288,105 @@
       "required_field_gaps": [
         "repository",
         "release_tag"
+      ]
+    },
+    {
+      "source": "Vercel Blog",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "Vercel MCP now supports Claude Enterprise-managed Auth",
+      "url": "https://vercel.com/changelog/claude-issued-enterprise-managed-auth-for-vercel-mcp",
+      "source_url": "https://vercel.com/changelog/claude-issued-enterprise-managed-auth-for-vercel-mcp",
+      "event_at": "2026-12-01T13:00:00+00:00",
+      "event_key": "repository_release:vercel-blog:143ed735ba3b:2026-12-01",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "vercel",
+      "ecosystem": "javascript",
+      "domain": [],
+      "language": [
+        "go"
+      ],
+      "framework": [
+        "claude"
+      ],
+      "topic": [],
+      "source_signal": [
+        "framework_adoption",
+        "migration",
+        "product_update",
+        "release",
+        "repository_release",
+        "rollout",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:javascript:vercel",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "source": "Vercel Blog",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "BYOK teams on AI Gateway can now use their own keys for fallback",
+      "url": "https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback",
+      "source_url": "https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback",
+      "event_at": "2026-12-01T08:00:00+00:00",
+      "event_key": "repository_release:vercel-blog:3c42095205e3:2026-12-01",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "0.20",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "vercel",
+      "ecosystem": "javascript",
+      "domain": [
+        "ai"
+      ],
+      "language": [],
+      "framework": [
+        "api"
+      ],
+      "topic": [],
+      "source_signal": [
+        "framework_adoption",
+        "migration",
+        "product_update",
+        "release",
+        "repository_release",
+        "rollout",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:javascript:vercel",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository"
       ]
     },
     {
@@ -2785,6 +3442,215 @@
       "trust_tier": "T2_institutional",
       "producer_role": "vendor_platform",
       "event_model": "repository_release",
+      "title": "Security Review now supports Deep Scans",
+      "url": "https://vercel.com/changelog/vercel-security-deep-scans",
+      "source_url": "https://vercel.com/changelog/vercel-security-deep-scans",
+      "event_at": "2026-12-01T00:00:00+00:00",
+      "event_key": "repository_release:vercel-blog:04fec24ea577:2026-12-01",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "vercel",
+      "ecosystem": "javascript",
+      "domain": [
+        "infrastructure",
+        "security"
+      ],
+      "language": [],
+      "framework": [],
+      "topic": [],
+      "source_signal": [
+        "framework_adoption",
+        "migration",
+        "product_update",
+        "release",
+        "repository_release",
+        "rollout",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:javascript:vercel",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "source": "Vercel Blog",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "Ergo 1.0 now available on AI Gateway",
+      "url": "https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway",
+      "source_url": "https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway",
+      "event_at": "2026-12-01T00:00:00+00:00",
+      "event_key": "repository_release:vercel-blog:55efa4c98098:2026-12-01",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "1.0",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "vercel",
+      "ecosystem": "javascript",
+      "domain": [
+        "platform",
+        "ai"
+      ],
+      "language": [],
+      "framework": [
+        "claude",
+        "api"
+      ],
+      "topic": [
+        "performance",
+        "caching"
+      ],
+      "source_signal": [
+        "framework_adoption",
+        "migration",
+        "product_update",
+        "release",
+        "repository_release",
+        "rollout",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:javascript:vercel",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository"
+      ]
+    },
+    {
+      "source": "Vercel Blog",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "Vercel Egress Firewall is available in private beta",
+      "url": "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta",
+      "source_url": "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta",
+      "event_at": "2026-12-01T00:00:00+00:00",
+      "event_key": "repository_release:vercel-blog:8f97d386bde1:2026-12-01",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "vercel",
+      "ecosystem": "javascript",
+      "domain": [
+        "infrastructure",
+        "ai",
+        "security"
+      ],
+      "language": [],
+      "framework": [],
+      "topic": [],
+      "source_signal": [
+        "framework_adoption",
+        "migration",
+        "product_update",
+        "release",
+        "repository_release",
+        "rollout",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:javascript:vercel",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "source": "Vercel Blog",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "GLM 5.4 now available on AI Gateway",
+      "url": "https://vercel.com/changelog/glm-5-4-now-available-on-ai-gateway",
+      "source_url": "https://vercel.com/changelog/glm-5-4-now-available-on-ai-gateway",
+      "event_at": "2026-12-01T00:00:00+00:00",
+      "event_key": "repository_release:vercel-blog:ee2403b86864:2026-12-01",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "5.4",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "vercel",
+      "ecosystem": "javascript",
+      "domain": [
+        "platform",
+        "ai"
+      ],
+      "language": [],
+      "framework": [
+        "transformer",
+        "claude",
+        "api"
+      ],
+      "topic": [
+        "performance",
+        "architecture",
+        "caching"
+      ],
+      "source_signal": [
+        "framework_adoption",
+        "migration",
+        "product_update",
+        "release",
+        "repository_release",
+        "rollout",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:javascript:vercel",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository"
+      ]
+    },
+    {
+      "source": "Vercel Blog",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
       "title": "Bring your own backend for Vercel Board",
       "url": "https://vercel.com/changelog/bring-your-own-backend-for-vercel-board",
       "source_url": "https://vercel.com/changelog/bring-your-own-backend-for-vercel-board",
@@ -2825,6 +3691,103 @@
       "canonical_key": "repository:github.com:vercel:board",
       "canonical_key_status": "complete",
       "required_field_gaps": []
+    },
+    {
+      "source": "GitHub Blog Engineering",
+      "source_type": "rss",
+      "trust_tier": "T1_authoritative",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+      "source_url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+      "event_at": "2026-11-30T17:30:00+00:00",
+      "event_key": "repository_release:github-blog-engineering:a404d4615ff2:2026-11-30",
+      "repository": "github.com/ai-and-ml/github-copilot",
+      "repository_host": "github.com",
+      "repository_owner": "ai-and-ml",
+      "repository_name": "github-copilot",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "github",
+      "ecosystem": "vendor-platform",
+      "domain": [
+        "ml",
+        "ai"
+      ],
+      "language": [],
+      "framework": [],
+      "topic": [],
+      "source_signal": [
+        "changelog",
+        "developer_adoption",
+        "engineering_blog",
+        "platform_update",
+        "release",
+        "repository_release",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "repository:github.com:ai-and-ml:github-copilot",
+      "canonical_key_status": "complete",
+      "required_field_gaps": [
+        "release_tag"
+      ]
+    },
+    {
+      "source": "GitHub Blog Engineering",
+      "source_type": "rss",
+      "trust_tier": "T1_authoritative",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+      "source_url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+      "event_at": "2026-11-30T16:00:00+00:00",
+      "event_key": "repository_release:github-blog-engineering:ed87db155de0:2026-11-30",
+      "repository": "github.com/security/vulnerability-research",
+      "repository_host": "github.com",
+      "repository_owner": "security",
+      "repository_name": "vulnerability-research",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "github",
+      "ecosystem": "vendor-platform",
+      "domain": [
+        "security"
+      ],
+      "language": [],
+      "framework": [],
+      "topic": [
+        "open source"
+      ],
+      "source_signal": [
+        "changelog",
+        "developer_adoption",
+        "engineering_blog",
+        "platform_update",
+        "release",
+        "repository_release",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "repository:github.com:security:vulnerability-research",
+      "canonical_key_status": "complete",
+      "required_field_gaps": [
+        "release_tag"
+      ]
     },
     {
       "source": "OpenAI News",
@@ -2879,51 +3842,6 @@
       "trust_tier": "T2_institutional",
       "producer_role": "vendor_platform",
       "event_model": "repository_release",
-      "title": "Stream a Vercel Sandbox desktop to your browser",
-      "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser",
-      "source_url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser",
-      "event_at": "2026-11-30T05:00:00+00:00",
-      "event_key": "repository_release:vercel-blog:277deaee0d59:2026-11-30",
-      "repository": "github.com/vercel-labs/screen-relay",
-      "repository_host": "github.com",
-      "repository_owner": "vercel-labs",
-      "repository_name": "screen-relay",
-      "release_tag": "4.12.0",
-      "package_name": "",
-      "registry": "",
-      "download_count": null,
-      "stars": null,
-      "forks": null,
-      "skill": "",
-      "employer": "",
-      "technology": "vercel",
-      "ecosystem": "javascript",
-      "domain": [],
-      "language": [],
-      "framework": [],
-      "topic": [
-        "streaming"
-      ],
-      "source_signal": [
-        "framework_adoption",
-        "migration",
-        "product_update",
-        "release",
-        "repository_release",
-        "rollout",
-        "vendor_platform"
-      ],
-      "signal_basis": "source_context_signal",
-      "canonical_key": "repository:github.com:vercel-labs:screen-relay",
-      "canonical_key_status": "complete",
-      "required_field_gaps": []
-    },
-    {
-      "source": "Vercel Blog",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "producer_role": "vendor_platform",
-      "event_model": "repository_release",
       "title": "Agents can now investigate and manage Vercel Firewall from the CLI",
       "url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
       "source_url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
@@ -2971,11 +3889,56 @@
       "trust_tier": "T2_institutional",
       "producer_role": "vendor_platform",
       "event_model": "repository_release",
-      "title": "Vercel Sandbox adds session lifecycle webhooks",
-      "url": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
-      "source_url": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
+      "title": "Stream a Vercel Sandbox desktop to your browser",
+      "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser",
+      "source_url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser",
+      "event_at": "2026-11-30T05:00:00+00:00",
+      "event_key": "repository_release:vercel-blog:277deaee0d59:2026-11-30",
+      "repository": "github.com/vercel-labs/screen-relay",
+      "repository_host": "github.com",
+      "repository_owner": "vercel-labs",
+      "repository_name": "screen-relay",
+      "release_tag": "4.12.0",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "vercel",
+      "ecosystem": "javascript",
+      "domain": [],
+      "language": [],
+      "framework": [],
+      "topic": [
+        "streaming"
+      ],
+      "source_signal": [
+        "framework_adoption",
+        "migration",
+        "product_update",
+        "release",
+        "repository_release",
+        "rollout",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "repository:github.com:vercel-labs:screen-relay",
+      "canonical_key_status": "complete",
+      "required_field_gaps": []
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "trust_tier": "T1_authoritative",
+      "producer_role": "model_platform",
+      "event_model": "repository_release",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
       "event_at": "2026-11-30T00:00:00+00:00",
-      "event_key": "repository_release:vercel-blog:9cca5721f0cb:2026-11-30",
+      "event_key": "repository_release:openai-news:42e75c4eeacc:2026-11-30",
       "repository": "",
       "repository_host": "",
       "repository_owner": "",
@@ -2988,75 +3951,26 @@
       "forks": null,
       "skill": "",
       "employer": "",
-      "technology": "vercel",
-      "ecosystem": "javascript",
+      "technology": "openai",
+      "ecosystem": "ai",
       "domain": [
-        "backend"
+        "ai"
       ],
       "language": [],
       "framework": [],
       "topic": [],
       "source_signal": [
-        "framework_adoption",
-        "migration",
-        "product_update",
+        "api_update",
+        "authoritative_tech_source",
+        "developer_adoption",
+        "model_platform",
+        "model_release",
         "release",
         "repository_release",
-        "rollout",
-        "vendor_platform"
+        "rollout"
       ],
       "signal_basis": "source_context_signal",
-      "canonical_key": "technology:javascript:vercel",
-      "canonical_key_status": "technology_proxy",
-      "required_field_gaps": [
-        "repository",
-        "release_tag"
-      ]
-    },
-    {
-      "source": "Vercel Blog",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "producer_role": "vendor_platform",
-      "event_model": "repository_release",
-      "title": "Vercel Connect adds a managed AWS connector",
-      "url": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
-      "source_url": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
-      "event_at": "2026-11-30T00:00:00+00:00",
-      "event_key": "repository_release:vercel-blog:d103f00c5a5c:2026-11-30",
-      "repository": "",
-      "repository_host": "",
-      "repository_owner": "",
-      "repository_name": "",
-      "release_tag": "",
-      "package_name": "",
-      "registry": "",
-      "download_count": null,
-      "stars": null,
-      "forks": null,
-      "skill": "",
-      "employer": "",
-      "technology": "vercel",
-      "ecosystem": "javascript",
-      "domain": [
-        "ai"
-      ],
-      "language": [],
-      "framework": [
-        "aws"
-      ],
-      "topic": [],
-      "source_signal": [
-        "framework_adoption",
-        "migration",
-        "product_update",
-        "release",
-        "repository_release",
-        "rollout",
-        "vendor_platform"
-      ],
-      "signal_basis": "source_context_signal",
-      "canonical_key": "technology:javascript:vercel",
+      "canonical_key": "technology:ai:openai",
       "canonical_key_status": "technology_proxy",
       "required_field_gaps": [
         "repository",
@@ -3125,11 +4039,11 @@
       "trust_tier": "T1_authoritative",
       "producer_role": "model_platform",
       "event_model": "repository_release",
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "source_url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
       "event_at": "2026-11-30T00:00:00+00:00",
-      "event_key": "repository_release:openai-news:42e75c4eeacc:2026-11-30",
+      "event_key": "repository_release:openai-news:e1c113cf7eac:2026-11-30",
       "repository": "",
       "repository_host": "",
       "repository_owner": "",
@@ -3144,9 +4058,7 @@
       "employer": "",
       "technology": "openai",
       "ecosystem": "ai",
-      "domain": [
-        "ai"
-      ],
+      "domain": [],
       "language": [],
       "framework": [],
       "topic": [],
@@ -3162,6 +4074,104 @@
       ],
       "signal_basis": "source_context_signal",
       "canonical_key": "technology:ai:openai",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "source": "Vercel Blog",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "Vercel Connect adds a managed AWS connector",
+      "url": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
+      "source_url": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
+      "event_at": "2026-11-30T00:00:00+00:00",
+      "event_key": "repository_release:vercel-blog:d103f00c5a5c:2026-11-30",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "vercel",
+      "ecosystem": "javascript",
+      "domain": [
+        "ai"
+      ],
+      "language": [],
+      "framework": [
+        "aws"
+      ],
+      "topic": [],
+      "source_signal": [
+        "framework_adoption",
+        "migration",
+        "product_update",
+        "release",
+        "repository_release",
+        "rollout",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:javascript:vercel",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "source": "Vercel Blog",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "Vercel Sandbox adds session lifecycle webhooks",
+      "url": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
+      "source_url": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
+      "event_at": "2026-11-30T00:00:00+00:00",
+      "event_key": "repository_release:vercel-blog:9cca5721f0cb:2026-11-30",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "vercel",
+      "ecosystem": "javascript",
+      "domain": [
+        "backend"
+      ],
+      "language": [],
+      "framework": [],
+      "topic": [],
+      "source_signal": [
+        "framework_adoption",
+        "migration",
+        "product_update",
+        "release",
+        "repository_release",
+        "rollout",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:javascript:vercel",
       "canonical_key_status": "technology_proxy",
       "required_field_gaps": [
         "repository",
@@ -3217,53 +4227,6 @@
       ]
     },
     {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "trust_tier": "T1_authoritative",
-      "producer_role": "model_platform",
-      "event_model": "repository_release",
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "source_url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "event_at": "2026-11-30T00:00:00+00:00",
-      "event_key": "repository_release:openai-news:e1c113cf7eac:2026-11-30",
-      "repository": "",
-      "repository_host": "",
-      "repository_owner": "",
-      "repository_name": "",
-      "release_tag": "",
-      "package_name": "",
-      "registry": "",
-      "download_count": null,
-      "stars": null,
-      "forks": null,
-      "skill": "",
-      "employer": "",
-      "technology": "openai",
-      "ecosystem": "ai",
-      "domain": [],
-      "language": [],
-      "framework": [],
-      "topic": [],
-      "source_signal": [
-        "api_update",
-        "authoritative_tech_source",
-        "developer_adoption",
-        "model_platform",
-        "model_release",
-        "release",
-        "repository_release",
-        "rollout"
-      ],
-      "signal_basis": "source_context_signal",
-      "canonical_key": "technology:ai:openai",
-      "canonical_key_status": "technology_proxy",
-      "required_field_gaps": [
-        "repository",
-        "release_tag"
-      ]
-    },
-    {
       "source": "Rust Blog",
       "source_type": "rss",
       "trust_tier": "T1_authoritative",
@@ -3310,263 +4273,6 @@
       "canonical_key": "repository:github.com:rust-lang:rust",
       "canonical_key_status": "complete",
       "required_field_gaps": []
-    },
-    {
-      "source": "Cloudflare Blog",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "producer_role": "vendor_platform",
-      "event_model": "repository_release",
-      "title": "Introducing Search for Agents",
-      "url": "https://blog.cloudflare.com/search-for-agents",
-      "source_url": "https://blog.cloudflare.com/search-for-agents",
-      "event_at": "2026-11-25T14:00:00+00:00",
-      "event_key": "repository_release:cloudflare-blog:170ba12c1bad:2026-11-25",
-      "repository": "",
-      "repository_host": "",
-      "repository_owner": "",
-      "repository_name": "",
-      "release_tag": "",
-      "package_name": "",
-      "registry": "",
-      "download_count": null,
-      "stars": null,
-      "forks": null,
-      "skill": "",
-      "employer": "",
-      "technology": "cloudflare",
-      "ecosystem": "cloud",
-      "domain": [
-        "ai"
-      ],
-      "language": [],
-      "framework": [
-        "api"
-      ],
-      "topic": [],
-      "source_signal": [
-        "authoritative_tech_source",
-        "deprecation",
-        "migration",
-        "platform_update",
-        "product_update",
-        "repository_release",
-        "rollout",
-        "vendor_platform"
-      ],
-      "signal_basis": "source_context_signal",
-      "canonical_key": "technology:cloud:cloudflare",
-      "canonical_key_status": "technology_proxy",
-      "required_field_gaps": [
-        "repository",
-        "release_tag"
-      ]
-    },
-    {
-      "source": "Vercel Blog",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "producer_role": "vendor_platform",
-      "event_model": "repository_release",
-      "title": "Standard builds for existing Pro teams have moved to usage-based billing",
-      "url": "https://vercel.com/changelog/standard-builds-for-existing-pro-teams-have-moved-to-usage-based-billing",
-      "source_url": "https://vercel.com/changelog/standard-builds-for-existing-pro-teams-have-moved-to-usage-based-billing",
-      "event_at": "2026-11-25T08:00:00+00:00",
-      "event_key": "repository_release:vercel-blog:fe1c4d089bec:2026-11-25",
-      "repository": "",
-      "repository_host": "",
-      "repository_owner": "",
-      "repository_name": "",
-      "release_tag": "0.014",
-      "package_name": "",
-      "registry": "",
-      "download_count": null,
-      "stars": null,
-      "forks": null,
-      "skill": "",
-      "employer": "",
-      "technology": "vercel",
-      "ecosystem": "javascript",
-      "domain": [],
-      "language": [
-        "go"
-      ],
-      "framework": [],
-      "topic": [],
-      "source_signal": [
-        "framework_adoption",
-        "migration",
-        "product_update",
-        "release",
-        "repository_release",
-        "rollout",
-        "vendor_platform"
-      ],
-      "signal_basis": "source_context_signal",
-      "canonical_key": "technology:javascript:vercel",
-      "canonical_key_status": "technology_proxy",
-      "required_field_gaps": [
-        "repository"
-      ]
-    },
-    {
-      "source": "Vercel Blog",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "producer_role": "vendor_platform",
-      "event_model": "repository_release",
-      "title": "How Cozey turns its operators into software builders on Vercel",
-      "url": "https://vercel.com/blog/how-cozey-turns-its-operators-into-software-builders-on-vercel",
-      "source_url": "https://vercel.com/blog/how-cozey-turns-its-operators-into-software-builders-on-vercel",
-      "event_at": "2026-11-25T05:00:00+00:00",
-      "event_key": "repository_release:vercel-blog:09c5623a3d74:2026-11-25",
-      "repository": "",
-      "repository_host": "",
-      "repository_owner": "",
-      "repository_name": "",
-      "release_tag": "1.2",
-      "package_name": "",
-      "registry": "",
-      "download_count": null,
-      "stars": null,
-      "forks": null,
-      "skill": "",
-      "employer": "",
-      "technology": "vercel",
-      "ecosystem": "javascript",
-      "domain": [
-        "backend",
-        "platform",
-        "ai"
-      ],
-      "language": [
-        "python",
-        "go"
-      ],
-      "framework": [
-        "next.js",
-        "aws"
-      ],
-      "topic": [
-        "performance",
-        "caching"
-      ],
-      "source_signal": [
-        "framework_adoption",
-        "migration",
-        "product_update",
-        "release",
-        "repository_release",
-        "rollout",
-        "vendor_platform"
-      ],
-      "signal_basis": "source_context_signal",
-      "canonical_key": "technology:javascript:vercel",
-      "canonical_key_status": "technology_proxy",
-      "required_field_gaps": [
-        "repository"
-      ]
-    },
-    {
-      "source": "Vercel Blog",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "producer_role": "vendor_platform",
-      "event_model": "repository_release",
-      "title": "Workflow is 10x faster, again",
-      "url": "https://vercel.com/changelog/workflows-speculative-execution",
-      "source_url": "https://vercel.com/changelog/workflows-speculative-execution",
-      "event_at": "2026-11-25T00:00:00+00:00",
-      "event_key": "repository_release:vercel-blog:fa796b45d699:2026-11-25",
-      "repository": "",
-      "repository_host": "",
-      "repository_owner": "",
-      "repository_name": "",
-      "release_tag": "5.8",
-      "package_name": "",
-      "registry": "",
-      "download_count": null,
-      "stars": null,
-      "forks": null,
-      "skill": "",
-      "employer": "",
-      "technology": "vercel",
-      "ecosystem": "javascript",
-      "domain": [
-        "ai"
-      ],
-      "language": [],
-      "framework": [],
-      "topic": [
-        "performance"
-      ],
-      "source_signal": [
-        "framework_adoption",
-        "migration",
-        "product_update",
-        "release",
-        "repository_release",
-        "rollout",
-        "vendor_platform"
-      ],
-      "signal_basis": "source_context_signal",
-      "canonical_key": "technology:javascript:vercel",
-      "canonical_key_status": "technology_proxy",
-      "required_field_gaps": [
-        "repository"
-      ]
-    },
-    {
-      "source": "Vercel Blog",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "producer_role": "vendor_platform",
-      "event_model": "repository_release",
-      "title": "All Sandbox runtimes now use Vercel Managed Images",
-      "url": "https://vercel.com/changelog/all-sandbox-runtimes-now-use-vercel-managed-images",
-      "source_url": "https://vercel.com/changelog/all-sandbox-runtimes-now-use-vercel-managed-images",
-      "event_at": "2026-11-24T18:00:00+00:00",
-      "event_key": "repository_release:vercel-blog:064cde63a438:2026-11-24",
-      "repository": "github.com/vercel/sandbox",
-      "repository_host": "github.com",
-      "repository_owner": "vercel",
-      "repository_name": "sandbox",
-      "release_tag": "",
-      "package_name": "",
-      "registry": "",
-      "download_count": null,
-      "stars": null,
-      "forks": null,
-      "skill": "",
-      "employer": "",
-      "technology": "vercel",
-      "ecosystem": "javascript",
-      "domain": [
-        "infrastructure"
-      ],
-      "language": [
-        "python",
-        "javascript"
-      ],
-      "framework": [
-        "claude"
-      ],
-      "topic": [],
-      "source_signal": [
-        "framework_adoption",
-        "migration",
-        "product_update",
-        "release",
-        "repository_release",
-        "rollout",
-        "vendor_platform"
-      ],
-      "signal_basis": "source_context_signal",
-      "canonical_key": "repository:github.com:vercel:sandbox",
-      "canonical_key_status": "complete",
-      "required_field_gaps": [
-        "release_tag"
-      ]
     },
     {
       "source": "HashiCorp Blog",
@@ -3671,73 +4377,21 @@
       ]
     },
     {
-      "source": "HashiCorp Blog",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "producer_role": "vendor_platform",
-      "event_model": "repository_release",
-      "title": "Building a secure foundation for AI on Kubernetes with HashiCorp Vault",
-      "url": "https://www.hashicorp.com/blog/building-a-secure-foundation-for-ai-on-kubernetes-with-hashicorp-vault",
-      "source_url": "https://www.hashicorp.com/blog/building-a-secure-foundation-for-ai-on-kubernetes-with-hashicorp-vault",
-      "event_at": "2026-11-18T17:00:00+00:00",
-      "event_key": "repository_release:hashicorp-blog:f5017604c3c9:2026-11-18",
-      "repository": "",
-      "repository_host": "",
-      "repository_owner": "",
-      "repository_name": "",
-      "release_tag": "",
-      "package_name": "",
-      "registry": "",
-      "download_count": null,
-      "stars": null,
-      "forks": null,
-      "skill": "",
-      "employer": "",
-      "technology": "terraform",
-      "ecosystem": "infrastructure",
-      "domain": [
-        "ai",
-        "kubernetes",
-        "cloud native"
-      ],
-      "language": [],
-      "framework": [
-        "kubernetes"
-      ],
-      "topic": [],
-      "source_signal": [
-        "deprecation",
-        "enterprise_adoption",
-        "migration",
-        "product_update",
-        "release",
-        "repository_release",
-        "vendor_platform"
-      ],
-      "signal_basis": "source_context_signal",
-      "canonical_key": "technology:infrastructure:terraform",
-      "canonical_key_status": "technology_proxy",
-      "required_field_gaps": [
-        "repository",
-        "release_tag"
-      ]
-    },
-    {
       "source": "Vercel Blog",
       "source_type": "rss",
       "trust_tier": "T2_institutional",
       "producer_role": "vendor_platform",
       "event_model": "repository_release",
-      "title": "Vercel Functions now support request bodies up to 20MiB",
-      "url": "https://vercel.com/changelog/vercel-functions-now-support-request-bodies-up-to-20mib",
-      "source_url": "https://vercel.com/changelog/vercel-functions-now-support-request-bodies-up-to-20mib",
-      "event_at": "2026-11-20T13:00:00+00:00",
-      "event_key": "repository_release:vercel-blog:c101e9e83286:2026-11-20",
+      "title": "Workflow is 10x faster, again",
+      "url": "https://vercel.com/changelog/workflows-speculative-execution",
+      "source_url": "https://vercel.com/changelog/workflows-speculative-execution",
+      "event_at": "2026-11-25T00:00:00+00:00",
+      "event_key": "repository_release:vercel-blog:fa796b45d699:2026-11-25",
       "repository": "",
       "repository_host": "",
       "repository_owner": "",
       "repository_name": "",
-      "release_tag": "",
+      "release_tag": "5.8",
       "package_name": "",
       "registry": "",
       "download_count": null,
@@ -3747,13 +4401,11 @@
       "employer": "",
       "technology": "vercel",
       "ecosystem": "javascript",
-      "domain": [],
-      "language": [
-        "python"
+      "domain": [
+        "ai"
       ],
-      "framework": [
-        "next.js"
-      ],
+      "language": [],
+      "framework": [],
       "topic": [
         "performance"
       ],
@@ -3770,8 +4422,7 @@
       "canonical_key": "technology:javascript:vercel",
       "canonical_key_status": "technology_proxy",
       "required_field_gaps": [
-        "repository",
-        "release_tag"
+        "repository"
       ]
     },
     {
@@ -3780,130 +4431,29 @@
       "trust_tier": "T2_institutional",
       "producer_role": "vendor_platform",
       "event_model": "repository_release",
-      "title": "Vercel Drives adds CLI commands and standalone SDKs",
-      "url": "https://vercel.com/changelog/vercel-drives-adds-cli-commands-and-standalone-sdks",
-      "source_url": "https://vercel.com/changelog/vercel-drives-adds-cli-commands-and-standalone-sdks",
-      "event_at": "2026-11-23T05:00:00+00:00",
-      "event_key": "repository_release:vercel-blog:d9b458c2e0f2:2026-11-23",
+      "title": "Standard builds for existing Pro teams have moved to usage-based billing",
+      "url": "https://vercel.com/changelog/standard-builds-for-existing-pro-teams-have-moved-to-usage-based-billing",
+      "source_url": "https://vercel.com/changelog/standard-builds-for-existing-pro-teams-have-moved-to-usage-based-billing",
+      "event_at": "2026-11-25T08:00:00+00:00",
+      "event_key": "repository_release:vercel-blog:fe1c4d089bec:2026-11-25",
       "repository": "",
       "repository_host": "",
       "repository_owner": "",
       "repository_name": "",
-      "release_tag": "",
-      "package_name": "install",
-      "registry": "npm",
+      "release_tag": "0.014",
+      "package_name": "",
+      "registry": "",
       "download_count": null,
       "stars": null,
       "forks": null,
       "skill": "",
       "employer": "",
-      "technology": "install",
-      "ecosystem": "npm",
+      "technology": "vercel",
+      "ecosystem": "javascript",
       "domain": [],
       "language": [
-        "python",
-        "typescript"
+        "go"
       ],
-      "framework": [
-        "rest",
-        "api"
-      ],
-      "topic": [
-        "observability"
-      ],
-      "source_signal": [
-        "framework_adoption",
-        "migration",
-        "product_update",
-        "release",
-        "repository_release",
-        "rollout",
-        "vendor_platform"
-      ],
-      "signal_basis": "source_context_signal",
-      "canonical_key": "technology:npm:install",
-      "canonical_key_status": "technology_proxy",
-      "required_field_gaps": [
-        "repository",
-        "release_tag"
-      ]
-    },
-    {
-      "source": "Vercel Blog",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "producer_role": "vendor_platform",
-      "event_model": "repository_release",
-      "title": "Vercel completes ISO/IEC 42001:2023 certification",
-      "url": "https://vercel.com/changelog/vercel-completes-iso-iec-42001-2023-certification",
-      "source_url": "https://vercel.com/changelog/vercel-completes-iso-iec-42001-2023-certification",
-      "event_at": "2026-11-20T00:00:00+00:00",
-      "event_key": "repository_release:vercel-blog:5d8c2d4105fd:2026-11-20",
-      "repository": "",
-      "repository_host": "",
-      "repository_owner": "",
-      "repository_name": "",
-      "release_tag": "",
-      "package_name": "",
-      "registry": "",
-      "download_count": null,
-      "stars": null,
-      "forks": null,
-      "skill": "",
-      "employer": "",
-      "technology": "vercel",
-      "ecosystem": "javascript",
-      "domain": [
-        "ai",
-        "security"
-      ],
-      "language": [],
-      "framework": [],
-      "topic": [],
-      "source_signal": [
-        "framework_adoption",
-        "migration",
-        "product_update",
-        "release",
-        "repository_release",
-        "rollout",
-        "vendor_platform"
-      ],
-      "signal_basis": "source_context_signal",
-      "canonical_key": "technology:javascript:vercel",
-      "canonical_key_status": "technology_proxy",
-      "required_field_gaps": [
-        "repository",
-        "release_tag"
-      ]
-    },
-    {
-      "source": "Vercel Blog",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "producer_role": "vendor_platform",
-      "event_model": "repository_release",
-      "title": "Vercel Billing CLI is now available",
-      "url": "https://vercel.com/changelog/vercel-billing-cli-is-now-available",
-      "source_url": "https://vercel.com/changelog/vercel-billing-cli-is-now-available",
-      "event_at": "2026-11-19T05:00:00+00:00",
-      "event_key": "repository_release:vercel-blog:2510f3b7e9af:2026-11-19",
-      "repository": "",
-      "repository_host": "",
-      "repository_owner": "",
-      "repository_name": "",
-      "release_tag": "65.17.0",
-      "package_name": "",
-      "registry": "",
-      "download_count": null,
-      "stars": null,
-      "forks": null,
-      "skill": "",
-      "employer": "",
-      "technology": "vercel",
-      "ecosystem": "javascript",
-      "domain": [],
-      "language": [],
       "framework": [],
       "topic": [],
       "source_signal": [
@@ -4075,102 +4625,6 @@
       "trust_tier": "T2_institutional",
       "producer_role": "vendor_platform",
       "event_model": "repository_release",
-      "title": "Choose AI Gateway providers by headquarters country",
-      "url": "https://vercel.com/changelog/choose-ai-gateway-providers-by-headquarters-country",
-      "source_url": "https://vercel.com/changelog/choose-ai-gateway-providers-by-headquarters-country",
-      "event_at": "2026-11-23T00:00:00+00:00",
-      "event_key": "repository_release:vercel-blog:0c5f08836436:2026-11-23",
-      "repository": "",
-      "repository_host": "",
-      "repository_owner": "",
-      "repository_name": "",
-      "release_tag": "",
-      "package_name": "",
-      "registry": "",
-      "download_count": null,
-      "stars": null,
-      "forks": null,
-      "skill": "",
-      "employer": "",
-      "technology": "vercel",
-      "ecosystem": "javascript",
-      "domain": [
-        "ai",
-        "security"
-      ],
-      "language": [],
-      "framework": [
-        "rest"
-      ],
-      "topic": [],
-      "source_signal": [
-        "framework_adoption",
-        "migration",
-        "product_update",
-        "release",
-        "repository_release",
-        "rollout",
-        "vendor_platform"
-      ],
-      "signal_basis": "source_context_signal",
-      "canonical_key": "technology:javascript:vercel",
-      "canonical_key_status": "technology_proxy",
-      "required_field_gaps": [
-        "repository",
-        "release_tag"
-      ]
-    },
-    {
-      "source": "Vercel Blog",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "producer_role": "vendor_platform",
-      "event_model": "repository_release",
-      "title": "Catch missing feature flags before they reach production",
-      "url": "https://vercel.com/changelog/catch-missing-feature-flags-before-they-reach-production",
-      "source_url": "https://vercel.com/changelog/catch-missing-feature-flags-before-they-reach-production",
-      "event_at": "2026-11-23T05:00:00+00:00",
-      "event_key": "repository_release:vercel-blog:d6c624b00578:2026-11-23",
-      "repository": "",
-      "repository_host": "",
-      "repository_owner": "",
-      "repository_name": "",
-      "release_tag": "4.5.0",
-      "package_name": "",
-      "registry": "",
-      "download_count": null,
-      "stars": null,
-      "forks": null,
-      "skill": "",
-      "employer": "",
-      "technology": "vercel",
-      "ecosystem": "javascript",
-      "domain": [],
-      "language": [],
-      "framework": [],
-      "topic": [],
-      "source_signal": [
-        "framework_adoption",
-        "migration",
-        "product_update",
-        "release",
-        "repository_release",
-        "rollout",
-        "vendor_platform"
-      ],
-      "signal_basis": "source_context_signal",
-      "canonical_key": "technology:javascript:vercel",
-      "canonical_key_status": "technology_proxy",
-      "required_field_gaps": [
-        "repository"
-      ]
-    },
-    {
-      "source": "Vercel Blog",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "producer_role": "vendor_platform",
-      "event_model": "repository_release",
       "title": "AWS PrivateLink endpoints are now available on Secure Compute",
       "url": "https://vercel.com/changelog/aws-privatelink-endpoints-are-now-available-on-secure-compute",
       "source_url": "https://vercel.com/changelog/aws-privatelink-endpoints-are-now-available-on-secure-compute",
@@ -4213,6 +4667,58 @@
       "canonical_key_status": "technology_proxy",
       "required_field_gaps": [
         "repository"
+      ]
+    },
+    {
+      "source": "Vercel Blog",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "All Sandbox runtimes now use Vercel Managed Images",
+      "url": "https://vercel.com/changelog/all-sandbox-runtimes-now-use-vercel-managed-images",
+      "source_url": "https://vercel.com/changelog/all-sandbox-runtimes-now-use-vercel-managed-images",
+      "event_at": "2026-11-24T18:00:00+00:00",
+      "event_key": "repository_release:vercel-blog:064cde63a438:2026-11-24",
+      "repository": "github.com/vercel/sandbox",
+      "repository_host": "github.com",
+      "repository_owner": "vercel",
+      "repository_name": "sandbox",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "vercel",
+      "ecosystem": "javascript",
+      "domain": [
+        "infrastructure"
+      ],
+      "language": [
+        "python",
+        "javascript"
+      ],
+      "framework": [
+        "claude"
+      ],
+      "topic": [],
+      "source_signal": [
+        "framework_adoption",
+        "migration",
+        "product_update",
+        "release",
+        "repository_release",
+        "rollout",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "repository:github.com:vercel:sandbox",
+      "canonical_key_status": "complete",
+      "required_field_gaps": [
+        "release_tag"
       ]
     },
     {
@@ -4314,107 +4820,6 @@
       "canonical_key_status": "technology_proxy",
       "required_field_gaps": [
         "repository"
-      ]
-    },
-    {
-      "source": "Vercel Blog",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "producer_role": "vendor_platform",
-      "event_model": "repository_release",
-      "title": "Agents can now find Vercel CLI commands by describing the task",
-      "url": "https://vercel.com/changelog/agents-can-now-find-vercel-cli-commands-by-describing-the-task",
-      "source_url": "https://vercel.com/changelog/agents-can-now-find-vercel-cli-commands-by-describing-the-task",
-      "event_at": "2026-11-19T05:00:00+00:00",
-      "event_key": "repository_release:vercel-blog:ff5bf0023942:2026-11-19",
-      "repository": "",
-      "repository_host": "",
-      "repository_owner": "",
-      "repository_name": "",
-      "release_tag": "",
-      "package_name": "",
-      "registry": "",
-      "download_count": null,
-      "stars": null,
-      "forks": null,
-      "skill": "",
-      "employer": "",
-      "technology": "vercel",
-      "ecosystem": "javascript",
-      "domain": [],
-      "language": [],
-      "framework": [
-        "api"
-      ],
-      "topic": [],
-      "source_signal": [
-        "framework_adoption",
-        "migration",
-        "product_update",
-        "release",
-        "repository_release",
-        "rollout",
-        "vendor_platform"
-      ],
-      "signal_basis": "source_context_signal",
-      "canonical_key": "technology:javascript:vercel",
-      "canonical_key_status": "technology_proxy",
-      "required_field_gaps": [
-        "repository",
-        "release_tag"
-      ]
-    },
-    {
-      "source": "Vercel Blog",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "producer_role": "vendor_platform",
-      "event_model": "repository_release",
-      "title": "Vercel completes ISO/IEC 42001:2023 certification",
-      "url": "https://vercel.com/blog/vercel-completes-iso-iec-42001-2023-certification",
-      "source_url": "https://vercel.com/blog/vercel-completes-iso-iec-42001-2023-certification",
-      "event_at": "2026-11-20T05:00:00+00:00",
-      "event_key": "repository_release:vercel-blog:36ed53299827:2026-11-20",
-      "repository": "",
-      "repository_host": "",
-      "repository_owner": "",
-      "repository_name": "",
-      "release_tag": "",
-      "package_name": "",
-      "registry": "",
-      "download_count": null,
-      "stars": null,
-      "forks": null,
-      "skill": "",
-      "employer": "",
-      "technology": "vercel",
-      "ecosystem": "javascript",
-      "domain": [
-        "infrastructure",
-        "ai",
-        "security"
-      ],
-      "language": [],
-      "framework": [],
-      "topic": [
-        "performance",
-        "open source"
-      ],
-      "source_signal": [
-        "framework_adoption",
-        "migration",
-        "product_update",
-        "release",
-        "repository_release",
-        "rollout",
-        "vendor_platform"
-      ],
-      "signal_basis": "source_context_signal",
-      "canonical_key": "technology:javascript:vercel",
-      "canonical_key_status": "technology_proxy",
-      "required_field_gaps": [
-        "repository",
-        "release_tag"
       ]
     },
     {
@@ -4580,21 +4985,21 @@
       ]
     },
     {
-      "source": "OpenAI News",
+      "source": "Vercel Blog",
       "source_type": "rss",
-      "trust_tier": "T1_authoritative",
-      "producer_role": "model_platform",
+      "trust_tier": "T2_institutional",
+      "producer_role": "vendor_platform",
       "event_model": "repository_release",
-      "title": "The Silent Consensus",
-      "url": "https://openai.com/index/the-silent-consensus",
-      "source_url": "https://openai.com/index/the-silent-consensus",
-      "event_at": "2026-11-18T10:00:00+00:00",
-      "event_key": "repository_release:openai-news:e683d40fba10:2026-11-18",
+      "title": "How Cozey turns its operators into software builders on Vercel",
+      "url": "https://vercel.com/blog/how-cozey-turns-its-operators-into-software-builders-on-vercel",
+      "source_url": "https://vercel.com/blog/how-cozey-turns-its-operators-into-software-builders-on-vercel",
+      "event_at": "2026-11-25T05:00:00+00:00",
+      "event_key": "repository_release:vercel-blog:09c5623a3d74:2026-11-25",
       "repository": "",
       "repository_host": "",
       "repository_owner": "",
       "repository_name": "",
-      "release_tag": "",
+      "release_tag": "1.2",
       "package_name": "",
       "registry": "",
       "download_count": null,
@@ -4602,30 +5007,39 @@
       "forks": null,
       "skill": "",
       "employer": "",
-      "technology": "openai",
-      "ecosystem": "ai",
+      "technology": "vercel",
+      "ecosystem": "javascript",
       "domain": [
+        "backend",
+        "platform",
         "ai"
       ],
-      "language": [],
-      "framework": [],
-      "topic": [],
+      "language": [
+        "python",
+        "go"
+      ],
+      "framework": [
+        "next.js",
+        "aws"
+      ],
+      "topic": [
+        "performance",
+        "caching"
+      ],
       "source_signal": [
-        "api_update",
-        "authoritative_tech_source",
-        "developer_adoption",
-        "model_platform",
-        "model_release",
+        "framework_adoption",
+        "migration",
+        "product_update",
         "release",
         "repository_release",
-        "rollout"
+        "rollout",
+        "vendor_platform"
       ],
       "signal_basis": "source_context_signal",
-      "canonical_key": "technology:ai:openai",
+      "canonical_key": "technology:javascript:vercel",
       "canonical_key_status": "technology_proxy",
       "required_field_gaps": [
-        "repository",
-        "release_tag"
+        "repository"
       ]
     },
     {
@@ -4681,57 +5095,6 @@
       "trust_tier": "T1_authoritative",
       "producer_role": "model_platform",
       "event_model": "repository_release",
-      "title": "Research acceleration: The jagged frontier",
-      "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-      "source_url": "https://openai.com/index/research-acceleration-jagged-frontier",
-      "event_at": "2026-11-18T08:00:00+00:00",
-      "event_key": "repository_release:openai-news:9fa731b0ef6c:2026-11-18",
-      "repository": "",
-      "repository_host": "",
-      "repository_owner": "",
-      "repository_name": "",
-      "release_tag": "",
-      "package_name": "",
-      "registry": "",
-      "download_count": null,
-      "stars": null,
-      "forks": null,
-      "skill": "",
-      "employer": "",
-      "technology": "openai",
-      "ecosystem": "ai",
-      "domain": [
-        "ai"
-      ],
-      "language": [],
-      "framework": [],
-      "topic": [
-        "performance"
-      ],
-      "source_signal": [
-        "api_update",
-        "authoritative_tech_source",
-        "developer_adoption",
-        "model_platform",
-        "model_release",
-        "release",
-        "repository_release",
-        "rollout"
-      ],
-      "signal_basis": "source_context_signal",
-      "canonical_key": "technology:ai:openai",
-      "canonical_key_status": "technology_proxy",
-      "required_field_gaps": [
-        "repository",
-        "release_tag"
-      ]
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "trust_tier": "T1_authoritative",
-      "producer_role": "model_platform",
-      "event_model": "repository_release",
       "title": "Perplexity and Intelligence",
       "url": "https://openai.com/index/perplexity-and-intelligence",
       "source_url": "https://openai.com/index/perplexity-and-intelligence",
@@ -4754,104 +5117,6 @@
       "domain": [
         "ai"
       ],
-      "language": [],
-      "framework": [],
-      "topic": [],
-      "source_signal": [
-        "api_update",
-        "authoritative_tech_source",
-        "developer_adoption",
-        "model_platform",
-        "model_release",
-        "release",
-        "repository_release",
-        "rollout"
-      ],
-      "signal_basis": "source_context_signal",
-      "canonical_key": "technology:ai:openai",
-      "canonical_key_status": "technology_proxy",
-      "required_field_gaps": [
-        "repository",
-        "release_tag"
-      ]
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "trust_tier": "T1_authoritative",
-      "producer_role": "model_platform",
-      "event_model": "repository_release",
-      "title": "Managing frontier AI risk: From training to deployment",
-      "url": "https://openai.com/index/managing-frontier-ai-risk",
-      "source_url": "https://openai.com/index/managing-frontier-ai-risk",
-      "event_at": "2026-11-18T06:00:00+00:00",
-      "event_key": "repository_release:openai-news:8b6ac2940fdc:2026-11-18",
-      "repository": "",
-      "repository_host": "",
-      "repository_owner": "",
-      "repository_name": "",
-      "release_tag": "",
-      "package_name": "",
-      "registry": "",
-      "download_count": null,
-      "stars": null,
-      "forks": null,
-      "skill": "",
-      "employer": "",
-      "technology": "openai",
-      "ecosystem": "ai",
-      "domain": [
-        "ai"
-      ],
-      "language": [],
-      "framework": [],
-      "topic": [
-        "monitoring"
-      ],
-      "source_signal": [
-        "api_update",
-        "authoritative_tech_source",
-        "developer_adoption",
-        "model_platform",
-        "model_release",
-        "release",
-        "repository_release",
-        "rollout"
-      ],
-      "signal_basis": "source_context_signal",
-      "canonical_key": "technology:ai:openai",
-      "canonical_key_status": "technology_proxy",
-      "required_field_gaps": [
-        "repository",
-        "release_tag"
-      ]
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "trust_tier": "T1_authoritative",
-      "producer_role": "model_platform",
-      "event_model": "repository_release",
-      "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-      "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-      "source_url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-      "event_at": "2026-11-18T00:00:00+00:00",
-      "event_key": "repository_release:openai-news:6cab9c8cd383:2026-11-18",
-      "repository": "",
-      "repository_host": "",
-      "repository_owner": "",
-      "repository_name": "",
-      "release_tag": "",
-      "package_name": "",
-      "registry": "",
-      "download_count": null,
-      "stars": null,
-      "forks": null,
-      "skill": "",
-      "employer": "",
-      "technology": "openai",
-      "ecosystem": "ai",
-      "domain": [],
       "language": [],
       "framework": [],
       "topic": [],
@@ -4948,102 +5213,6 @@
       "domain": [
         "ai"
       ],
-      "language": [],
-      "framework": [],
-      "topic": [],
-      "source_signal": [
-        "api_update",
-        "authoritative_tech_source",
-        "developer_adoption",
-        "model_platform",
-        "model_release",
-        "release",
-        "repository_release",
-        "rollout"
-      ],
-      "signal_basis": "source_context_signal",
-      "canonical_key": "technology:ai:openai",
-      "canonical_key_status": "technology_proxy",
-      "required_field_gaps": [
-        "repository",
-        "release_tag"
-      ]
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "trust_tier": "T1_authoritative",
-      "producer_role": "model_platform",
-      "event_model": "repository_release",
-      "title": "Introducing GPT-6.2 Astra and Sol",
-      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "source_url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "event_at": "2026-11-17T17:45:00+00:00",
-      "event_key": "repository_release:openai-news:549a77347d5e:2026-11-17",
-      "repository": "",
-      "repository_host": "",
-      "repository_owner": "",
-      "repository_name": "",
-      "release_tag": "6.2",
-      "package_name": "",
-      "registry": "",
-      "download_count": null,
-      "stars": null,
-      "forks": null,
-      "skill": "",
-      "employer": "",
-      "technology": "openai",
-      "ecosystem": "ai",
-      "domain": [],
-      "language": [],
-      "framework": [
-        "gpt",
-        "api"
-      ],
-      "topic": [],
-      "source_signal": [
-        "api_update",
-        "authoritative_tech_source",
-        "developer_adoption",
-        "model_platform",
-        "model_release",
-        "release",
-        "repository_release",
-        "rollout"
-      ],
-      "signal_basis": "source_context_signal",
-      "canonical_key": "technology:ai:openai",
-      "canonical_key_status": "technology_proxy",
-      "required_field_gaps": [
-        "repository"
-      ]
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "trust_tier": "T1_authoritative",
-      "producer_role": "model_platform",
-      "event_model": "repository_release",
-      "title": "Inside the Codex sandbox",
-      "url": "https://openai.com/index/inside-the-codex-sandbox",
-      "source_url": "https://openai.com/index/inside-the-codex-sandbox",
-      "event_at": "2026-11-18T08:00:00+00:00",
-      "event_key": "repository_release:openai-news:53f2a14376dd:2026-11-18",
-      "repository": "",
-      "repository_host": "",
-      "repository_owner": "",
-      "repository_name": "",
-      "release_tag": "",
-      "package_name": "",
-      "registry": "",
-      "download_count": null,
-      "stars": null,
-      "forks": null,
-      "skill": "",
-      "employer": "",
-      "technology": "openai",
-      "ecosystem": "ai",
-      "domain": [],
       "language": [],
       "framework": [],
       "topic": [],
@@ -5191,57 +5360,6 @@
       "domain": [],
       "language": [],
       "framework": [],
-      "topic": [],
-      "source_signal": [
-        "api_update",
-        "authoritative_tech_source",
-        "developer_adoption",
-        "model_platform",
-        "model_release",
-        "release",
-        "repository_release",
-        "rollout"
-      ],
-      "signal_basis": "source_context_signal",
-      "canonical_key": "technology:ai:openai",
-      "canonical_key_status": "technology_proxy",
-      "required_field_gaps": [
-        "repository",
-        "release_tag"
-      ]
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "trust_tier": "T1_authoritative",
-      "producer_role": "model_platform",
-      "event_model": "repository_release",
-      "title": "Advancing chip design with OpenAI models",
-      "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-      "source_url": "https://openai.com/index/advancing-chip-design-with-our-models",
-      "event_at": "2026-11-18T00:00:00+00:00",
-      "event_key": "repository_release:openai-news:c7d3ecb00643:2026-11-18",
-      "repository": "",
-      "repository_host": "",
-      "repository_owner": "",
-      "repository_name": "",
-      "release_tag": "",
-      "package_name": "",
-      "registry": "",
-      "download_count": null,
-      "stars": null,
-      "forks": null,
-      "skill": "",
-      "employer": "",
-      "technology": "openai",
-      "ecosystem": "ai",
-      "domain": [
-        "ai"
-      ],
-      "language": [],
-      "framework": [
-        "gpt"
-      ],
       "topic": [],
       "source_signal": [
         "api_update",
@@ -5484,53 +5602,6 @@
       "domain": [
         "security"
       ],
-      "language": [],
-      "framework": [],
-      "topic": [],
-      "source_signal": [
-        "api_update",
-        "authoritative_tech_source",
-        "developer_adoption",
-        "model_platform",
-        "model_release",
-        "release",
-        "repository_release",
-        "rollout"
-      ],
-      "signal_basis": "source_context_signal",
-      "canonical_key": "technology:ai:openai",
-      "canonical_key_status": "technology_proxy",
-      "required_field_gaps": [
-        "repository",
-        "release_tag"
-      ]
-    },
-    {
-      "source": "OpenAI News",
-      "source_type": "rss",
-      "trust_tier": "T1_authoritative",
-      "producer_role": "model_platform",
-      "event_model": "repository_release",
-      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-      "url": "https://openai.com/business/customer-stories/sumitomo-life",
-      "source_url": "https://openai.com/business/customer-stories/sumitomo-life",
-      "event_at": "2026-11-18T08:00:00+00:00",
-      "event_key": "repository_release:openai-news:b527b6f0ddce:2026-11-18",
-      "repository": "",
-      "repository_host": "",
-      "repository_owner": "",
-      "repository_name": "",
-      "release_tag": "",
-      "package_name": "",
-      "registry": "",
-      "download_count": null,
-      "stars": null,
-      "forks": null,
-      "skill": "",
-      "employer": "",
-      "technology": "openai",
-      "ecosystem": "ai",
-      "domain": [],
       "language": [],
       "framework": [],
       "topic": [],
@@ -5855,15 +5926,62 @@
       "trust_tier": "T1_authoritative",
       "producer_role": "vendor_platform",
       "event_model": "repository_release",
-      "title": "Building the Agent Host Protocol for sessions that continue across devices",
-      "url": "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices",
-      "source_url": "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices",
-      "event_at": "2026-11-17T18:20:40+00:00",
-      "event_key": "repository_release:github-blog-engineering:964aca3f2d3b:2026-11-17",
-      "repository": "",
-      "repository_host": "",
-      "repository_owner": "",
-      "repository_name": "",
+      "title": "The best things in open source are built together",
+      "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together",
+      "source_url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together",
+      "event_at": "2026-11-19T16:00:00+00:00",
+      "event_key": "repository_release:github-blog-engineering:1933b50a235f:2026-11-19",
+      "repository": "github.com/open-source/maintainers",
+      "repository_host": "github.com",
+      "repository_owner": "open-source",
+      "repository_name": "maintainers",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "github",
+      "ecosystem": "vendor-platform",
+      "domain": [],
+      "language": [],
+      "framework": [],
+      "topic": [
+        "open source"
+      ],
+      "source_signal": [
+        "changelog",
+        "developer_adoption",
+        "engineering_blog",
+        "platform_update",
+        "release",
+        "repository_release",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "repository:github.com:open-source:maintainers",
+      "canonical_key_status": "complete",
+      "required_field_gaps": [
+        "release_tag"
+      ]
+    },
+    {
+      "source": "GitHub Blog Engineering",
+      "source_type": "rss",
+      "trust_tier": "T1_authoritative",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "These are the gifts developers will actually want",
+      "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want",
+      "source_url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want",
+      "event_at": "2026-11-24T16:00:00+00:00",
+      "event_key": "repository_release:github-blog-engineering:73d620500d36:2026-11-24",
+      "repository": "github.com/news-insights/company-news",
+      "repository_host": "github.com",
+      "repository_owner": "news-insights",
+      "repository_name": "company-news",
       "release_tag": "",
       "package_name": "",
       "registry": "",
@@ -5888,7 +6006,152 @@
         "vendor_platform"
       ],
       "signal_basis": "source_context_signal",
-      "canonical_key": "technology:vendor-platform:github",
+      "canonical_key": "repository:github.com:news-insights:company-news",
+      "canonical_key_status": "complete",
+      "required_field_gaps": [
+        "release_tag"
+      ]
+    },
+    {
+      "source": "GitHub Blog Engineering",
+      "source_type": "rss",
+      "trust_tier": "T1_authoritative",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "Art of play in the age of AI",
+      "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai",
+      "source_url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai",
+      "event_at": "2026-11-25T16:00:00+00:00",
+      "event_key": "repository_release:github-blog-engineering:8a2a155f0c1c:2026-11-25",
+      "repository": "github.com/news-insights/company-news",
+      "repository_host": "github.com",
+      "repository_owner": "news-insights",
+      "repository_name": "company-news",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "github",
+      "ecosystem": "vendor-platform",
+      "domain": [
+        "ai"
+      ],
+      "language": [],
+      "framework": [],
+      "topic": [],
+      "source_signal": [
+        "changelog",
+        "developer_adoption",
+        "engineering_blog",
+        "platform_update",
+        "release",
+        "repository_release",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "repository:github.com:news-insights:company-news",
+      "canonical_key_status": "complete",
+      "required_field_gaps": [
+        "release_tag"
+      ]
+    },
+    {
+      "source": "GitHub Blog Engineering",
+      "source_type": "rss",
+      "trust_tier": "T1_authoritative",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "How to choose the next safe step in application modernization",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization",
+      "source_url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization",
+      "event_at": "2026-11-25T15:00:00+00:00",
+      "event_key": "repository_release:github-blog-engineering:6abe1afb8f1f:2026-11-25",
+      "repository": "github.com/ai-and-ml/github-copilot",
+      "repository_host": "github.com",
+      "repository_owner": "ai-and-ml",
+      "repository_name": "github-copilot",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "github",
+      "ecosystem": "vendor-platform",
+      "domain": [
+        "ml",
+        "ai"
+      ],
+      "language": [],
+      "framework": [],
+      "topic": [],
+      "source_signal": [
+        "changelog",
+        "developer_adoption",
+        "engineering_blog",
+        "platform_update",
+        "release",
+        "repository_release",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "repository:github.com:ai-and-ml:github-copilot",
+      "canonical_key_status": "complete",
+      "required_field_gaps": [
+        "release_tag"
+      ]
+    },
+    {
+      "source": "Cloudflare Blog",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "Introducing Search for Agents",
+      "url": "https://blog.cloudflare.com/search-for-agents",
+      "source_url": "https://blog.cloudflare.com/search-for-agents",
+      "event_at": "2026-11-25T14:00:00+00:00",
+      "event_key": "repository_release:cloudflare-blog:170ba12c1bad:2026-11-25",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "cloudflare",
+      "ecosystem": "cloud",
+      "domain": [
+        "ai"
+      ],
+      "language": [],
+      "framework": [
+        "api"
+      ],
+      "topic": [],
+      "source_signal": [
+        "authoritative_tech_source",
+        "deprecation",
+        "migration",
+        "platform_update",
+        "product_update",
+        "repository_release",
+        "rollout",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:cloud:cloudflare",
       "canonical_key_status": "technology_proxy",
       "required_field_gaps": [
         "repository",
@@ -5928,53 +6191,6 @@
       "topic": [
         "logging"
       ],
-      "source_signal": [
-        "authoritative_tech_source",
-        "deprecation",
-        "migration",
-        "platform_update",
-        "product_update",
-        "repository_release",
-        "rollout",
-        "vendor_platform"
-      ],
-      "signal_basis": "source_context_signal",
-      "canonical_key": "technology:cloud:cloudflare",
-      "canonical_key_status": "technology_proxy",
-      "required_field_gaps": [
-        "repository",
-        "release_tag"
-      ]
-    },
-    {
-      "source": "Cloudflare Blog",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "producer_role": "vendor_platform",
-      "event_model": "repository_release",
-      "title": "Quad9’s withdrawal from France: A canary in the coal mine",
-      "url": "https://blog.cloudflare.com/quad9-withdrawal-from-france",
-      "source_url": "https://blog.cloudflare.com/quad9-withdrawal-from-france",
-      "event_at": "2026-11-17T20:24:27+00:00",
-      "event_key": "repository_release:cloudflare-blog:340c2ff0827f:2026-11-17",
-      "repository": "",
-      "repository_host": "",
-      "repository_owner": "",
-      "repository_name": "",
-      "release_tag": "",
-      "package_name": "",
-      "registry": "",
-      "download_count": null,
-      "stars": null,
-      "forks": null,
-      "skill": "",
-      "employer": "",
-      "technology": "cloudflare",
-      "ecosystem": "cloud",
-      "domain": [],
-      "language": [],
-      "framework": [],
-      "topic": [],
       "source_signal": [
         "authoritative_tech_source",
         "deprecation",
@@ -6095,11 +6311,11 @@
       "trust_tier": "T2_institutional",
       "producer_role": "vendor_platform",
       "event_model": "repository_release",
-      "title": "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team",
-      "url": "https://blog.cloudflare.com/open-clairic",
-      "source_url": "https://blog.cloudflare.com/open-clairic",
-      "event_at": "2026-11-18T22:00:00+00:00",
-      "event_key": "repository_release:cloudflare-blog:79b71893e69d:2026-11-18",
+      "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
+      "url": "https://blog.cloudflare.com/nginx2root",
+      "source_url": "https://blog.cloudflare.com/nginx2root",
+      "event_at": "2026-11-20T01:58:29+00:00",
+      "event_key": "repository_release:cloudflare-blog:ff4da9032d2d:2026-11-20",
       "repository": "",
       "repository_host": "",
       "repository_owner": "",
@@ -6114,9 +6330,7 @@
       "employer": "",
       "technology": "cloudflare",
       "ecosystem": "cloud",
-      "domain": [
-        "ai"
-      ],
+      "domain": [],
       "language": [],
       "framework": [],
       "topic": [],
@@ -6144,11 +6358,11 @@
       "trust_tier": "T2_institutional",
       "producer_role": "vendor_platform",
       "event_model": "repository_release",
-      "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
-      "url": "https://blog.cloudflare.com/nginx2root",
-      "source_url": "https://blog.cloudflare.com/nginx2root",
-      "event_at": "2026-11-20T01:58:29+00:00",
-      "event_key": "repository_release:cloudflare-blog:ff4da9032d2d:2026-11-20",
+      "title": "Internet traffic and attacks during the 2026 U.S. midterm elections",
+      "url": "https://blog.cloudflare.com/internet-traffic-2026-us-election",
+      "source_url": "https://blog.cloudflare.com/internet-traffic-2026-us-election",
+      "event_at": "2026-11-19T14:00:00+00:00",
+      "event_key": "repository_release:cloudflare-blog:a67e4808fe94:2026-11-19",
       "repository": "",
       "repository_host": "",
       "repository_owner": "",
@@ -6164,6 +6378,989 @@
       "technology": "cloudflare",
       "ecosystem": "cloud",
       "domain": [],
+      "language": [],
+      "framework": [],
+      "topic": [],
+      "source_signal": [
+        "authoritative_tech_source",
+        "deprecation",
+        "migration",
+        "platform_update",
+        "product_update",
+        "repository_release",
+        "rollout",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:cloud:cloudflare",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "source": "HashiCorp Blog",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "Building a secure foundation for AI on Kubernetes with HashiCorp Vault",
+      "url": "https://www.hashicorp.com/blog/building-a-secure-foundation-for-ai-on-kubernetes-with-hashicorp-vault",
+      "source_url": "https://www.hashicorp.com/blog/building-a-secure-foundation-for-ai-on-kubernetes-with-hashicorp-vault",
+      "event_at": "2026-11-18T17:00:00+00:00",
+      "event_key": "repository_release:hashicorp-blog:f5017604c3c9:2026-11-18",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "terraform",
+      "ecosystem": "infrastructure",
+      "domain": [
+        "ai",
+        "kubernetes",
+        "cloud native"
+      ],
+      "language": [],
+      "framework": [
+        "kubernetes"
+      ],
+      "topic": [],
+      "source_signal": [
+        "deprecation",
+        "enterprise_adoption",
+        "migration",
+        "product_update",
+        "release",
+        "repository_release",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:infrastructure:terraform",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "source": "Vercel Blog",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "Vercel Functions now support request bodies up to 20MiB",
+      "url": "https://vercel.com/changelog/vercel-functions-now-support-request-bodies-up-to-20mib",
+      "source_url": "https://vercel.com/changelog/vercel-functions-now-support-request-bodies-up-to-20mib",
+      "event_at": "2026-11-20T13:00:00+00:00",
+      "event_key": "repository_release:vercel-blog:c101e9e83286:2026-11-20",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "vercel",
+      "ecosystem": "javascript",
+      "domain": [],
+      "language": [
+        "python"
+      ],
+      "framework": [
+        "next.js"
+      ],
+      "topic": [
+        "performance"
+      ],
+      "source_signal": [
+        "framework_adoption",
+        "migration",
+        "product_update",
+        "release",
+        "repository_release",
+        "rollout",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:javascript:vercel",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "source": "Vercel Blog",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "Vercel Drives adds CLI commands and standalone SDKs",
+      "url": "https://vercel.com/changelog/vercel-drives-adds-cli-commands-and-standalone-sdks",
+      "source_url": "https://vercel.com/changelog/vercel-drives-adds-cli-commands-and-standalone-sdks",
+      "event_at": "2026-11-23T05:00:00+00:00",
+      "event_key": "repository_release:vercel-blog:d9b458c2e0f2:2026-11-23",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "install",
+      "registry": "npm",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "install",
+      "ecosystem": "npm",
+      "domain": [],
+      "language": [
+        "python",
+        "typescript"
+      ],
+      "framework": [
+        "rest",
+        "api"
+      ],
+      "topic": [
+        "observability"
+      ],
+      "source_signal": [
+        "framework_adoption",
+        "migration",
+        "product_update",
+        "release",
+        "repository_release",
+        "rollout",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:npm:install",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "source": "Vercel Blog",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "Vercel completes ISO/IEC 42001:2023 certification",
+      "url": "https://vercel.com/changelog/vercel-completes-iso-iec-42001-2023-certification",
+      "source_url": "https://vercel.com/changelog/vercel-completes-iso-iec-42001-2023-certification",
+      "event_at": "2026-11-20T00:00:00+00:00",
+      "event_key": "repository_release:vercel-blog:5d8c2d4105fd:2026-11-20",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "vercel",
+      "ecosystem": "javascript",
+      "domain": [
+        "ai",
+        "security"
+      ],
+      "language": [],
+      "framework": [],
+      "topic": [],
+      "source_signal": [
+        "framework_adoption",
+        "migration",
+        "product_update",
+        "release",
+        "repository_release",
+        "rollout",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:javascript:vercel",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "source": "Vercel Blog",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "Vercel Billing CLI is now available",
+      "url": "https://vercel.com/changelog/vercel-billing-cli-is-now-available",
+      "source_url": "https://vercel.com/changelog/vercel-billing-cli-is-now-available",
+      "event_at": "2026-11-19T05:00:00+00:00",
+      "event_key": "repository_release:vercel-blog:2510f3b7e9af:2026-11-19",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "65.17.0",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "vercel",
+      "ecosystem": "javascript",
+      "domain": [],
+      "language": [],
+      "framework": [],
+      "topic": [],
+      "source_signal": [
+        "framework_adoption",
+        "migration",
+        "product_update",
+        "release",
+        "repository_release",
+        "rollout",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:javascript:vercel",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository"
+      ]
+    },
+    {
+      "source": "Vercel Blog",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "Choose AI Gateway providers by headquarters country",
+      "url": "https://vercel.com/changelog/choose-ai-gateway-providers-by-headquarters-country",
+      "source_url": "https://vercel.com/changelog/choose-ai-gateway-providers-by-headquarters-country",
+      "event_at": "2026-11-23T00:00:00+00:00",
+      "event_key": "repository_release:vercel-blog:0c5f08836436:2026-11-23",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "vercel",
+      "ecosystem": "javascript",
+      "domain": [
+        "ai",
+        "security"
+      ],
+      "language": [],
+      "framework": [
+        "rest"
+      ],
+      "topic": [],
+      "source_signal": [
+        "framework_adoption",
+        "migration",
+        "product_update",
+        "release",
+        "repository_release",
+        "rollout",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:javascript:vercel",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "source": "Vercel Blog",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "Catch missing feature flags before they reach production",
+      "url": "https://vercel.com/changelog/catch-missing-feature-flags-before-they-reach-production",
+      "source_url": "https://vercel.com/changelog/catch-missing-feature-flags-before-they-reach-production",
+      "event_at": "2026-11-23T05:00:00+00:00",
+      "event_key": "repository_release:vercel-blog:d6c624b00578:2026-11-23",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "4.5.0",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "vercel",
+      "ecosystem": "javascript",
+      "domain": [],
+      "language": [],
+      "framework": [],
+      "topic": [],
+      "source_signal": [
+        "framework_adoption",
+        "migration",
+        "product_update",
+        "release",
+        "repository_release",
+        "rollout",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:javascript:vercel",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository"
+      ]
+    },
+    {
+      "source": "Vercel Blog",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "Agents can now find Vercel CLI commands by describing the task",
+      "url": "https://vercel.com/changelog/agents-can-now-find-vercel-cli-commands-by-describing-the-task",
+      "source_url": "https://vercel.com/changelog/agents-can-now-find-vercel-cli-commands-by-describing-the-task",
+      "event_at": "2026-11-19T05:00:00+00:00",
+      "event_key": "repository_release:vercel-blog:ff5bf0023942:2026-11-19",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "vercel",
+      "ecosystem": "javascript",
+      "domain": [],
+      "language": [],
+      "framework": [
+        "api"
+      ],
+      "topic": [],
+      "source_signal": [
+        "framework_adoption",
+        "migration",
+        "product_update",
+        "release",
+        "repository_release",
+        "rollout",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:javascript:vercel",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "source": "Vercel Blog",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "Vercel completes ISO/IEC 42001:2023 certification",
+      "url": "https://vercel.com/blog/vercel-completes-iso-iec-42001-2023-certification",
+      "source_url": "https://vercel.com/blog/vercel-completes-iso-iec-42001-2023-certification",
+      "event_at": "2026-11-20T05:00:00+00:00",
+      "event_key": "repository_release:vercel-blog:36ed53299827:2026-11-20",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "vercel",
+      "ecosystem": "javascript",
+      "domain": [
+        "infrastructure",
+        "ai",
+        "security"
+      ],
+      "language": [],
+      "framework": [],
+      "topic": [
+        "performance",
+        "open source"
+      ],
+      "source_signal": [
+        "framework_adoption",
+        "migration",
+        "product_update",
+        "release",
+        "repository_release",
+        "rollout",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:javascript:vercel",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "trust_tier": "T1_authoritative",
+      "producer_role": "model_platform",
+      "event_model": "repository_release",
+      "title": "The Silent Consensus",
+      "url": "https://openai.com/index/the-silent-consensus",
+      "source_url": "https://openai.com/index/the-silent-consensus",
+      "event_at": "2026-11-18T10:00:00+00:00",
+      "event_key": "repository_release:openai-news:e683d40fba10:2026-11-18",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "openai",
+      "ecosystem": "ai",
+      "domain": [
+        "ai"
+      ],
+      "language": [],
+      "framework": [],
+      "topic": [],
+      "source_signal": [
+        "api_update",
+        "authoritative_tech_source",
+        "developer_adoption",
+        "model_platform",
+        "model_release",
+        "release",
+        "repository_release",
+        "rollout"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:ai:openai",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "trust_tier": "T1_authoritative",
+      "producer_role": "model_platform",
+      "event_model": "repository_release",
+      "title": "Research acceleration: The jagged frontier",
+      "url": "https://openai.com/index/research-acceleration-jagged-frontier",
+      "source_url": "https://openai.com/index/research-acceleration-jagged-frontier",
+      "event_at": "2026-11-18T08:00:00+00:00",
+      "event_key": "repository_release:openai-news:9fa731b0ef6c:2026-11-18",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "openai",
+      "ecosystem": "ai",
+      "domain": [
+        "ai"
+      ],
+      "language": [],
+      "framework": [],
+      "topic": [
+        "performance"
+      ],
+      "source_signal": [
+        "api_update",
+        "authoritative_tech_source",
+        "developer_adoption",
+        "model_platform",
+        "model_release",
+        "release",
+        "repository_release",
+        "rollout"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:ai:openai",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "trust_tier": "T1_authoritative",
+      "producer_role": "model_platform",
+      "event_model": "repository_release",
+      "title": "Managing frontier AI risk: From training to deployment",
+      "url": "https://openai.com/index/managing-frontier-ai-risk",
+      "source_url": "https://openai.com/index/managing-frontier-ai-risk",
+      "event_at": "2026-11-18T06:00:00+00:00",
+      "event_key": "repository_release:openai-news:8b6ac2940fdc:2026-11-18",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "openai",
+      "ecosystem": "ai",
+      "domain": [
+        "ai"
+      ],
+      "language": [],
+      "framework": [],
+      "topic": [
+        "monitoring"
+      ],
+      "source_signal": [
+        "api_update",
+        "authoritative_tech_source",
+        "developer_adoption",
+        "model_platform",
+        "model_release",
+        "release",
+        "repository_release",
+        "rollout"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:ai:openai",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "trust_tier": "T1_authoritative",
+      "producer_role": "model_platform",
+      "event_model": "repository_release",
+      "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+      "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+      "source_url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+      "event_at": "2026-11-18T00:00:00+00:00",
+      "event_key": "repository_release:openai-news:6cab9c8cd383:2026-11-18",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "openai",
+      "ecosystem": "ai",
+      "domain": [],
+      "language": [],
+      "framework": [],
+      "topic": [],
+      "source_signal": [
+        "api_update",
+        "authoritative_tech_source",
+        "developer_adoption",
+        "model_platform",
+        "model_release",
+        "release",
+        "repository_release",
+        "rollout"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:ai:openai",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "trust_tier": "T1_authoritative",
+      "producer_role": "model_platform",
+      "event_model": "repository_release",
+      "title": "Introducing GPT-6.2 Astra and Sol",
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+      "source_url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+      "event_at": "2026-11-17T17:45:00+00:00",
+      "event_key": "repository_release:openai-news:549a77347d5e:2026-11-17",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "6.2",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "openai",
+      "ecosystem": "ai",
+      "domain": [],
+      "language": [],
+      "framework": [
+        "gpt",
+        "api"
+      ],
+      "topic": [],
+      "source_signal": [
+        "api_update",
+        "authoritative_tech_source",
+        "developer_adoption",
+        "model_platform",
+        "model_release",
+        "release",
+        "repository_release",
+        "rollout"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:ai:openai",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository"
+      ]
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "trust_tier": "T1_authoritative",
+      "producer_role": "model_platform",
+      "event_model": "repository_release",
+      "title": "Inside the Codex sandbox",
+      "url": "https://openai.com/index/inside-the-codex-sandbox",
+      "source_url": "https://openai.com/index/inside-the-codex-sandbox",
+      "event_at": "2026-11-18T08:00:00+00:00",
+      "event_key": "repository_release:openai-news:53f2a14376dd:2026-11-18",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "openai",
+      "ecosystem": "ai",
+      "domain": [],
+      "language": [],
+      "framework": [],
+      "topic": [],
+      "source_signal": [
+        "api_update",
+        "authoritative_tech_source",
+        "developer_adoption",
+        "model_platform",
+        "model_release",
+        "release",
+        "repository_release",
+        "rollout"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:ai:openai",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "trust_tier": "T1_authoritative",
+      "producer_role": "model_platform",
+      "event_model": "repository_release",
+      "title": "Advancing chip design with OpenAI models",
+      "url": "https://openai.com/index/advancing-chip-design-with-our-models",
+      "source_url": "https://openai.com/index/advancing-chip-design-with-our-models",
+      "event_at": "2026-11-18T00:00:00+00:00",
+      "event_key": "repository_release:openai-news:c7d3ecb00643:2026-11-18",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "openai",
+      "ecosystem": "ai",
+      "domain": [
+        "ai"
+      ],
+      "language": [],
+      "framework": [
+        "gpt"
+      ],
+      "topic": [],
+      "source_signal": [
+        "api_update",
+        "authoritative_tech_source",
+        "developer_adoption",
+        "model_platform",
+        "model_release",
+        "release",
+        "repository_release",
+        "rollout"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:ai:openai",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "source": "OpenAI News",
+      "source_type": "rss",
+      "trust_tier": "T1_authoritative",
+      "producer_role": "model_platform",
+      "event_model": "repository_release",
+      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+      "url": "https://openai.com/business/customer-stories/sumitomo-life",
+      "source_url": "https://openai.com/business/customer-stories/sumitomo-life",
+      "event_at": "2026-11-18T08:00:00+00:00",
+      "event_key": "repository_release:openai-news:b527b6f0ddce:2026-11-18",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "openai",
+      "ecosystem": "ai",
+      "domain": [],
+      "language": [],
+      "framework": [],
+      "topic": [],
+      "source_signal": [
+        "api_update",
+        "authoritative_tech_source",
+        "developer_adoption",
+        "model_platform",
+        "model_release",
+        "release",
+        "repository_release",
+        "rollout"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:ai:openai",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "source": "GitHub Blog Engineering",
+      "source_type": "rss",
+      "trust_tier": "T1_authoritative",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "Building the Agent Host Protocol for sessions that continue across devices",
+      "url": "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices",
+      "source_url": "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices",
+      "event_at": "2026-11-17T18:20:40+00:00",
+      "event_key": "repository_release:github-blog-engineering:964aca3f2d3b:2026-11-17",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "github",
+      "ecosystem": "vendor-platform",
+      "domain": [],
+      "language": [],
+      "framework": [],
+      "topic": [],
+      "source_signal": [
+        "changelog",
+        "developer_adoption",
+        "engineering_blog",
+        "platform_update",
+        "release",
+        "repository_release",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:vendor-platform:github",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "source": "Cloudflare Blog",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "Quad9’s withdrawal from France: A canary in the coal mine",
+      "url": "https://blog.cloudflare.com/quad9-withdrawal-from-france",
+      "source_url": "https://blog.cloudflare.com/quad9-withdrawal-from-france",
+      "event_at": "2026-11-17T20:24:27+00:00",
+      "event_key": "repository_release:cloudflare-blog:340c2ff0827f:2026-11-17",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "cloudflare",
+      "ecosystem": "cloud",
+      "domain": [],
+      "language": [],
+      "framework": [],
+      "topic": [],
+      "source_signal": [
+        "authoritative_tech_source",
+        "deprecation",
+        "migration",
+        "platform_update",
+        "product_update",
+        "repository_release",
+        "rollout",
+        "vendor_platform"
+      ],
+      "signal_basis": "source_context_signal",
+      "canonical_key": "technology:cloud:cloudflare",
+      "canonical_key_status": "technology_proxy",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "source": "Cloudflare Blog",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "producer_role": "vendor_platform",
+      "event_model": "repository_release",
+      "title": "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team",
+      "url": "https://blog.cloudflare.com/open-clairic",
+      "source_url": "https://blog.cloudflare.com/open-clairic",
+      "event_at": "2026-11-18T22:00:00+00:00",
+      "event_key": "repository_release:cloudflare-blog:79b71893e69d:2026-11-18",
+      "repository": "",
+      "repository_host": "",
+      "repository_owner": "",
+      "repository_name": "",
+      "release_tag": "",
+      "package_name": "",
+      "registry": "",
+      "download_count": null,
+      "stars": null,
+      "forks": null,
+      "skill": "",
+      "employer": "",
+      "technology": "cloudflare",
+      "ecosystem": "cloud",
+      "domain": [
+        "ai"
+      ],
       "language": [],
       "framework": [],
       "topic": [],
@@ -6214,53 +7411,6 @@
       "language": [
         "java"
       ],
-      "framework": [],
-      "topic": [],
-      "source_signal": [
-        "authoritative_tech_source",
-        "deprecation",
-        "migration",
-        "platform_update",
-        "product_update",
-        "repository_release",
-        "rollout",
-        "vendor_platform"
-      ],
-      "signal_basis": "source_context_signal",
-      "canonical_key": "technology:cloud:cloudflare",
-      "canonical_key_status": "technology_proxy",
-      "required_field_gaps": [
-        "repository",
-        "release_tag"
-      ]
-    },
-    {
-      "source": "Cloudflare Blog",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "producer_role": "vendor_platform",
-      "event_model": "repository_release",
-      "title": "Internet traffic and attacks during the 2026 U.S. midterm elections",
-      "url": "https://blog.cloudflare.com/internet-traffic-2026-us-election",
-      "source_url": "https://blog.cloudflare.com/internet-traffic-2026-us-election",
-      "event_at": "2026-11-19T14:00:00+00:00",
-      "event_key": "repository_release:cloudflare-blog:a67e4808fe94:2026-11-19",
-      "repository": "",
-      "repository_host": "",
-      "repository_owner": "",
-      "repository_name": "",
-      "release_tag": "",
-      "package_name": "",
-      "registry": "",
-      "download_count": null,
-      "stars": null,
-      "forks": null,
-      "skill": "",
-      "employer": "",
-      "technology": "cloudflare",
-      "ecosystem": "cloud",
-      "domain": [],
-      "language": [],
       "framework": [],
       "topic": [],
       "source_signal": [
@@ -7235,210 +8385,189 @@
         "repository",
         "release_tag"
       ]
-    },
-    {
-      "source": "Vercel Blog",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "producer_role": "vendor_platform",
-      "event_model": "repository_release",
-      "title": "Vercel Drives now reads files up to 6x faster",
-      "url": "https://vercel.com/changelog/vercel-drives-now-reads-files-up-to-6x-faster",
-      "source_url": "https://vercel.com/changelog/vercel-drives-now-reads-files-up-to-6x-faster",
-      "event_at": "2026-11-18T00:00:00+00:00",
-      "event_key": "repository_release:vercel-blog:b9910b6efa4f:2026-11-18",
-      "repository": "",
-      "repository_host": "",
-      "repository_owner": "",
-      "repository_name": "",
-      "release_tag": "",
-      "package_name": "",
-      "registry": "",
-      "download_count": null,
-      "stars": null,
-      "forks": null,
-      "skill": "",
-      "employer": "",
-      "technology": "vercel",
-      "ecosystem": "javascript",
-      "domain": [],
-      "language": [],
-      "framework": [],
-      "topic": [
-        "performance"
-      ],
-      "source_signal": [
-        "framework_adoption",
-        "migration",
-        "product_update",
-        "release",
-        "repository_release",
-        "rollout",
-        "vendor_platform"
-      ],
-      "signal_basis": "source_context_signal",
-      "canonical_key": "technology:javascript:vercel",
-      "canonical_key_status": "technology_proxy",
-      "required_field_gaps": [
-        "repository",
-        "release_tag"
-      ]
-    },
-    {
-      "source": "Vercel Blog",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "producer_role": "vendor_platform",
-      "event_model": "repository_release",
-      "title": "Single-second static deployments now support more assets",
-      "url": "https://vercel.com/changelog/single-second-static-deployments-now-support-more-assets",
-      "source_url": "https://vercel.com/changelog/single-second-static-deployments-now-support-more-assets",
-      "event_at": "2026-11-18T00:00:00+00:00",
-      "event_key": "repository_release:vercel-blog:a70ba91551b4:2026-11-18",
-      "repository": "",
-      "repository_host": "",
-      "repository_owner": "",
-      "repository_name": "",
-      "release_tag": "",
-      "package_name": "",
-      "registry": "",
-      "download_count": null,
-      "stars": null,
-      "forks": null,
-      "skill": "",
-      "employer": "",
-      "technology": "vercel",
-      "ecosystem": "javascript",
-      "domain": [],
-      "language": [
-        "javascript"
-      ],
-      "framework": [
-        "rest",
-        "api"
-      ],
-      "topic": [],
-      "source_signal": [
-        "framework_adoption",
-        "migration",
-        "product_update",
-        "release",
-        "repository_release",
-        "rollout",
-        "vendor_platform"
-      ],
-      "signal_basis": "source_context_signal",
-      "canonical_key": "technology:javascript:vercel",
-      "canonical_key_status": "technology_proxy",
-      "required_field_gaps": [
-        "repository",
-        "release_tag"
-      ]
-    },
-    {
-      "source": "Rust Blog",
-      "source_type": "rss",
-      "trust_tier": "T1_authoritative",
-      "producer_role": "open_source_maintainer",
-      "event_model": "repository_release",
-      "title": "Announcing Rust 1.100.0",
-      "url": "https://blog.rust-lang.org/2026/11/12/Rust-1.100.0",
-      "source_url": "https://blog.rust-lang.org/2026/11/12/Rust-1.100.0",
-      "event_at": "2026-11-12T00:00:00+00:00",
-      "event_key": "repository_release:rust-blog:b8c82d5c01fe:2026-11-12",
-      "repository": "github.com/rust-lang/rust",
-      "repository_host": "github.com",
-      "repository_owner": "rust-lang",
-      "repository_name": "rust",
-      "release_tag": "1.100.0",
-      "package_name": "when",
-      "registry": "crates.io",
-      "download_count": null,
-      "stars": null,
-      "forks": null,
-      "skill": "",
-      "employer": "",
-      "technology": "when",
-      "ecosystem": "crates.io",
-      "domain": [
-        "platform"
-      ],
-      "language": [
-        "python",
-        "rust"
-      ],
-      "framework": [
-        "api"
-      ],
-      "topic": [
-        "tracing",
-        "testing",
-        "caching"
-      ],
-      "source_signal": [
-        "authoritative_tech_source",
-        "breaking_change",
-        "migration",
-        "open_source_maintainer",
-        "release",
-        "release_note",
-        "repository_release",
-        "version"
-      ],
-      "signal_basis": "source_context_signal",
-      "canonical_key": "repository:github.com:rust-lang:rust",
-      "canonical_key_status": "complete",
-      "required_field_gaps": []
-    },
-    {
-      "source": "Cloudflare Blog",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "producer_role": "vendor_platform",
-      "event_model": "repository_release",
-      "title": "Choosing QuePaxa, an unusual consensus algorithm",
-      "url": "https://blog.cloudflare.com/choosing-quepaxa",
-      "source_url": "https://blog.cloudflare.com/choosing-quepaxa",
-      "event_at": "2026-11-11T14:24:46+00:00",
-      "event_key": "repository_release:cloudflare-blog:1e25c4d1d22c:2026-11-11",
-      "repository": "",
-      "repository_host": "",
-      "repository_owner": "",
-      "repository_name": "",
-      "release_tag": "",
-      "package_name": "",
-      "registry": "",
-      "download_count": null,
-      "stars": null,
-      "forks": null,
-      "skill": "",
-      "employer": "",
-      "technology": "cloudflare",
-      "ecosystem": "cloud",
-      "domain": [],
-      "language": [],
-      "framework": [],
-      "topic": [],
-      "source_signal": [
-        "authoritative_tech_source",
-        "deprecation",
-        "migration",
-        "platform_update",
-        "product_update",
-        "repository_release",
-        "rollout",
-        "vendor_platform"
-      ],
-      "signal_basis": "source_context_signal",
-      "canonical_key": "technology:cloud:cloudflare",
-      "canonical_key_status": "technology_proxy",
-      "required_field_gaps": [
-        "repository",
-        "release_tag"
-      ]
     }
   ],
   "daily_review_items": [
+    {
+      "reason": "missing_required_fields",
+      "event_model": "repository_release",
+      "source": "OpenAI News",
+      "title": "The demand for frontier intelligence",
+      "event_key": "repository_release:openai-news:f2921a416040:2026-12-02",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "reason": "technology_proxy_canonical_key",
+      "event_model": "repository_release",
+      "source": "OpenAI News",
+      "title": "The demand for frontier intelligence",
+      "event_key": "repository_release:openai-news:f2921a416040:2026-12-02",
+      "canonical_key": "technology:ai:openai"
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "repository_release",
+      "source": "GitHub Blog Engineering",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "event_key": "repository_release:github-blog-engineering:0bc637d93d75:2026-12-02",
+      "required_field_gaps": [
+        "release_tag"
+      ]
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "repository_release",
+      "source": "Vercel Blog",
+      "title": "Vercel MCP can now run AI Gateway models",
+      "event_key": "repository_release:vercel-blog:3a585d075c6b:2026-12-02",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "reason": "technology_proxy_canonical_key",
+      "event_model": "repository_release",
+      "source": "Vercel Blog",
+      "title": "Vercel MCP can now run AI Gateway models",
+      "event_key": "repository_release:vercel-blog:3a585d075c6b:2026-12-02",
+      "canonical_key": "technology:javascript:vercel"
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "repository_release",
+      "source": "Cloudflare Blog",
+      "title": "Varlock is joining Cloudflare",
+      "event_key": "repository_release:cloudflare-blog:e23951d3f971:2026-12-02",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "reason": "technology_proxy_canonical_key",
+      "event_model": "repository_release",
+      "source": "Cloudflare Blog",
+      "title": "Varlock is joining Cloudflare",
+      "event_key": "repository_release:cloudflare-blog:e23951d3f971:2026-12-02",
+      "canonical_key": "technology:cloud:cloudflare"
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "repository_release",
+      "source": "OpenAI News",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "event_key": "repository_release:openai-news:a7ba952ed867:2026-12-02",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "reason": "technology_proxy_canonical_key",
+      "event_model": "repository_release",
+      "source": "OpenAI News",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "event_key": "repository_release:openai-news:a7ba952ed867:2026-12-02",
+      "canonical_key": "technology:ai:openai"
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "repository_release",
+      "source": "Vercel Blog",
+      "title": "SubQ Savant 1.4 now available on AI Gateway",
+      "event_key": "repository_release:vercel-blog:633efbe9ce2b:2026-12-02",
+      "required_field_gaps": [
+        "repository"
+      ]
+    },
+    {
+      "reason": "technology_proxy_canonical_key",
+      "event_model": "repository_release",
+      "source": "Vercel Blog",
+      "title": "SubQ Savant 1.4 now available on AI Gateway",
+      "event_key": "repository_release:vercel-blog:633efbe9ce2b:2026-12-02",
+      "canonical_key": "technology:javascript:vercel"
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "repository_release",
+      "source": "OpenAI News",
+      "title": "Bringing dots to more people in ChatGPT",
+      "event_key": "repository_release:openai-news:472e764eb88a:2026-12-02",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "reason": "technology_proxy_canonical_key",
+      "event_model": "repository_release",
+      "source": "OpenAI News",
+      "title": "Bringing dots to more people in ChatGPT",
+      "event_key": "repository_release:openai-news:472e764eb88a:2026-12-02",
+      "canonical_key": "technology:ai:openai"
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "repository_release",
+      "source": "Vercel Blog",
+      "title": "Fish Audio S3 Pro and Transcribe 2 Pro now available on AI Gateway for free",
+      "event_key": "repository_release:vercel-blog:51dde06e2286:2026-12-02",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "reason": "technology_proxy_canonical_key",
+      "event_model": "repository_release",
+      "source": "Vercel Blog",
+      "title": "Fish Audio S3 Pro and Transcribe 2 Pro now available on AI Gateway for free",
+      "event_key": "repository_release:vercel-blog:51dde06e2286:2026-12-02",
+      "canonical_key": "technology:javascript:vercel"
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "repository_release",
+      "source": "Vercel Blog",
+      "title": "Vercel CI now supports public GitHub repositories",
+      "event_key": "repository_release:vercel-blog:9facc2ff019b:2026-12-01",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "reason": "technology_proxy_canonical_key",
+      "event_model": "repository_release",
+      "source": "Vercel Blog",
+      "title": "Vercel CI now supports public GitHub repositories",
+      "event_key": "repository_release:vercel-blog:9facc2ff019b:2026-12-01",
+      "canonical_key": "technology:javascript:vercel"
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "repository_release",
+      "source": "Vercel Blog",
+      "title": "Streamlined domain setup and overview page",
+      "event_key": "repository_release:vercel-blog:ad221e650359:2026-12-01",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "reason": "technology_proxy_canonical_key",
+      "event_model": "repository_release",
+      "source": "Vercel Blog",
+      "title": "Streamlined domain setup and overview page",
+      "event_key": "repository_release:vercel-blog:ad221e650359:2026-12-01",
+      "canonical_key": "technology:javascript:vercel"
+    },
     {
       "reason": "missing_required_fields",
       "event_model": "repository_release",
@@ -7461,6 +8590,43 @@
     {
       "reason": "missing_required_fields",
       "event_model": "repository_release",
+      "source": "Vercel Blog",
+      "title": "Vercel MCP now supports Claude Enterprise-managed Auth",
+      "event_key": "repository_release:vercel-blog:143ed735ba3b:2026-12-01",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "reason": "technology_proxy_canonical_key",
+      "event_model": "repository_release",
+      "source": "Vercel Blog",
+      "title": "Vercel MCP now supports Claude Enterprise-managed Auth",
+      "event_key": "repository_release:vercel-blog:143ed735ba3b:2026-12-01",
+      "canonical_key": "technology:javascript:vercel"
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "repository_release",
+      "source": "Vercel Blog",
+      "title": "BYOK teams on AI Gateway can now use their own keys for fallback",
+      "event_key": "repository_release:vercel-blog:3c42095205e3:2026-12-01",
+      "required_field_gaps": [
+        "repository"
+      ]
+    },
+    {
+      "reason": "technology_proxy_canonical_key",
+      "event_model": "repository_release",
+      "source": "Vercel Blog",
+      "title": "BYOK teams on AI Gateway can now use their own keys for fallback",
+      "event_key": "repository_release:vercel-blog:3c42095205e3:2026-12-01",
+      "canonical_key": "technology:javascript:vercel"
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "repository_release",
       "source": "Cloudflare Blog",
       "title": "Post-quantum cryptography is still safe",
       "event_key": "repository_release:cloudflare-blog:ca5d3e830d78:2026-12-01",
@@ -7476,6 +8642,100 @@
       "title": "Post-quantum cryptography is still safe",
       "event_key": "repository_release:cloudflare-blog:ca5d3e830d78:2026-12-01",
       "canonical_key": "technology:cloud:cloudflare"
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "repository_release",
+      "source": "Vercel Blog",
+      "title": "Security Review now supports Deep Scans",
+      "event_key": "repository_release:vercel-blog:04fec24ea577:2026-12-01",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "reason": "technology_proxy_canonical_key",
+      "event_model": "repository_release",
+      "source": "Vercel Blog",
+      "title": "Security Review now supports Deep Scans",
+      "event_key": "repository_release:vercel-blog:04fec24ea577:2026-12-01",
+      "canonical_key": "technology:javascript:vercel"
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "repository_release",
+      "source": "Vercel Blog",
+      "title": "Ergo 1.0 now available on AI Gateway",
+      "event_key": "repository_release:vercel-blog:55efa4c98098:2026-12-01",
+      "required_field_gaps": [
+        "repository"
+      ]
+    },
+    {
+      "reason": "technology_proxy_canonical_key",
+      "event_model": "repository_release",
+      "source": "Vercel Blog",
+      "title": "Ergo 1.0 now available on AI Gateway",
+      "event_key": "repository_release:vercel-blog:55efa4c98098:2026-12-01",
+      "canonical_key": "technology:javascript:vercel"
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "repository_release",
+      "source": "Vercel Blog",
+      "title": "Vercel Egress Firewall is available in private beta",
+      "event_key": "repository_release:vercel-blog:8f97d386bde1:2026-12-01",
+      "required_field_gaps": [
+        "repository",
+        "release_tag"
+      ]
+    },
+    {
+      "reason": "technology_proxy_canonical_key",
+      "event_model": "repository_release",
+      "source": "Vercel Blog",
+      "title": "Vercel Egress Firewall is available in private beta",
+      "event_key": "repository_release:vercel-blog:8f97d386bde1:2026-12-01",
+      "canonical_key": "technology:javascript:vercel"
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "repository_release",
+      "source": "Vercel Blog",
+      "title": "GLM 5.4 now available on AI Gateway",
+      "event_key": "repository_release:vercel-blog:ee2403b86864:2026-12-01",
+      "required_field_gaps": [
+        "repository"
+      ]
+    },
+    {
+      "reason": "technology_proxy_canonical_key",
+      "event_model": "repository_release",
+      "source": "Vercel Blog",
+      "title": "GLM 5.4 now available on AI Gateway",
+      "event_key": "repository_release:vercel-blog:ee2403b86864:2026-12-01",
+      "canonical_key": "technology:javascript:vercel"
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "repository_release",
+      "source": "GitHub Blog Engineering",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "event_key": "repository_release:github-blog-engineering:a404d4615ff2:2026-11-30",
+      "required_field_gaps": [
+        "release_tag"
+      ]
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "repository_release",
+      "source": "GitHub Blog Engineering",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "event_key": "repository_release:github-blog-engineering:ed87db155de0:2026-11-30",
+      "required_field_gaps": [
+        "release_tag"
+      ]
     },
     {
       "reason": "missing_required_fields",
@@ -7509,9 +8769,9 @@
     {
       "reason": "missing_required_fields",
       "event_model": "repository_release",
-      "source": "Vercel Blog",
-      "title": "Vercel Sandbox adds session lifecycle webhooks",
-      "event_key": "repository_release:vercel-blog:9cca5721f0cb:2026-11-30",
+      "source": "OpenAI News",
+      "title": "People must remain in control of the future",
+      "event_key": "repository_release:openai-news:42e75c4eeacc:2026-11-30",
       "required_field_gaps": [
         "repository",
         "release_tag"
@@ -7520,29 +8780,10 @@
     {
       "reason": "technology_proxy_canonical_key",
       "event_model": "repository_release",
-      "source": "Vercel Blog",
-      "title": "Vercel Sandbox adds session lifecycle webhooks",
-      "event_key": "repository_release:vercel-blog:9cca5721f0cb:2026-11-30",
-      "canonical_key": "technology:javascript:vercel"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "repository_release",
-      "source": "Vercel Blog",
-      "title": "Vercel Connect adds a managed AWS connector",
-      "event_key": "repository_release:vercel-blog:d103f00c5a5c:2026-11-30",
-      "required_field_gaps": [
-        "repository",
-        "release_tag"
-      ]
-    },
-    {
-      "reason": "technology_proxy_canonical_key",
-      "event_model": "repository_release",
-      "source": "Vercel Blog",
-      "title": "Vercel Connect adds a managed AWS connector",
-      "event_key": "repository_release:vercel-blog:d103f00c5a5c:2026-11-30",
-      "canonical_key": "technology:javascript:vercel"
+      "source": "OpenAI News",
+      "title": "People must remain in control of the future",
+      "event_key": "repository_release:openai-news:42e75c4eeacc:2026-11-30",
+      "canonical_key": "technology:ai:openai"
     },
     {
       "reason": "missing_required_fields",
@@ -7567,44 +8808,6 @@
       "reason": "missing_required_fields",
       "event_model": "repository_release",
       "source": "OpenAI News",
-      "title": "People must remain in control of the future",
-      "event_key": "repository_release:openai-news:42e75c4eeacc:2026-11-30",
-      "required_field_gaps": [
-        "repository",
-        "release_tag"
-      ]
-    },
-    {
-      "reason": "technology_proxy_canonical_key",
-      "event_model": "repository_release",
-      "source": "OpenAI News",
-      "title": "People must remain in control of the future",
-      "event_key": "repository_release:openai-news:42e75c4eeacc:2026-11-30",
-      "canonical_key": "technology:ai:openai"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "repository_release",
-      "source": "Vercel Blog",
-      "title": "Centralized firewall management now in public beta",
-      "event_key": "repository_release:vercel-blog:3396c2fd2501:2026-11-30",
-      "required_field_gaps": [
-        "repository",
-        "release_tag"
-      ]
-    },
-    {
-      "reason": "technology_proxy_canonical_key",
-      "event_model": "repository_release",
-      "source": "Vercel Blog",
-      "title": "Centralized firewall management now in public beta",
-      "event_key": "repository_release:vercel-blog:3396c2fd2501:2026-11-30",
-      "canonical_key": "technology:javascript:vercel"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "repository_release",
-      "source": "OpenAI News",
       "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
       "event_key": "repository_release:openai-news:e1c113cf7eac:2026-11-30",
       "required_field_gaps": [
@@ -7623,148 +8826,9 @@
     {
       "reason": "missing_required_fields",
       "event_model": "repository_release",
-      "source": "Cloudflare Blog",
-      "title": "Introducing Search for Agents",
-      "event_key": "repository_release:cloudflare-blog:170ba12c1bad:2026-11-25",
-      "required_field_gaps": [
-        "repository",
-        "release_tag"
-      ]
-    },
-    {
-      "reason": "technology_proxy_canonical_key",
-      "event_model": "repository_release",
-      "source": "Cloudflare Blog",
-      "title": "Introducing Search for Agents",
-      "event_key": "repository_release:cloudflare-blog:170ba12c1bad:2026-11-25",
-      "canonical_key": "technology:cloud:cloudflare"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "repository_release",
       "source": "Vercel Blog",
-      "title": "Standard builds for existing Pro teams have moved to usage-based billing",
-      "event_key": "repository_release:vercel-blog:fe1c4d089bec:2026-11-25",
-      "required_field_gaps": [
-        "repository"
-      ]
-    },
-    {
-      "reason": "technology_proxy_canonical_key",
-      "event_model": "repository_release",
-      "source": "Vercel Blog",
-      "title": "Standard builds for existing Pro teams have moved to usage-based billing",
-      "event_key": "repository_release:vercel-blog:fe1c4d089bec:2026-11-25",
-      "canonical_key": "technology:javascript:vercel"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "repository_release",
-      "source": "Vercel Blog",
-      "title": "How Cozey turns its operators into software builders on Vercel",
-      "event_key": "repository_release:vercel-blog:09c5623a3d74:2026-11-25",
-      "required_field_gaps": [
-        "repository"
-      ]
-    },
-    {
-      "reason": "technology_proxy_canonical_key",
-      "event_model": "repository_release",
-      "source": "Vercel Blog",
-      "title": "How Cozey turns its operators into software builders on Vercel",
-      "event_key": "repository_release:vercel-blog:09c5623a3d74:2026-11-25",
-      "canonical_key": "technology:javascript:vercel"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "repository_release",
-      "source": "Vercel Blog",
-      "title": "Workflow is 10x faster, again",
-      "event_key": "repository_release:vercel-blog:fa796b45d699:2026-11-25",
-      "required_field_gaps": [
-        "repository"
-      ]
-    },
-    {
-      "reason": "technology_proxy_canonical_key",
-      "event_model": "repository_release",
-      "source": "Vercel Blog",
-      "title": "Workflow is 10x faster, again",
-      "event_key": "repository_release:vercel-blog:fa796b45d699:2026-11-25",
-      "canonical_key": "technology:javascript:vercel"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "repository_release",
-      "source": "Vercel Blog",
-      "title": "All Sandbox runtimes now use Vercel Managed Images",
-      "event_key": "repository_release:vercel-blog:064cde63a438:2026-11-24",
-      "required_field_gaps": [
-        "release_tag"
-      ]
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "repository_release",
-      "source": "HashiCorp Blog",
-      "title": "Terraform introduces tfpolicy support for Stacks, SCIM support, and more",
-      "event_key": "repository_release:hashicorp-blog:0f9e46f240ca:2026-11-23",
-      "required_field_gaps": [
-        "repository",
-        "release_tag"
-      ]
-    },
-    {
-      "reason": "technology_proxy_canonical_key",
-      "event_model": "repository_release",
-      "source": "HashiCorp Blog",
-      "title": "Terraform introduces tfpolicy support for Stacks, SCIM support, and more",
-      "event_key": "repository_release:hashicorp-blog:0f9e46f240ca:2026-11-23",
-      "canonical_key": "technology:infrastructure:terraform"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "repository_release",
-      "source": "HashiCorp Blog",
-      "title": "Nomad in 2026: A Year of Scale, Security, and Ecosystem Velocity",
-      "event_key": "repository_release:hashicorp-blog:4f3dbdb3b6ec:2026-11-20",
-      "required_field_gaps": [
-        "repository"
-      ]
-    },
-    {
-      "reason": "technology_proxy_canonical_key",
-      "event_model": "repository_release",
-      "source": "HashiCorp Blog",
-      "title": "Nomad in 2026: A Year of Scale, Security, and Ecosystem Velocity",
-      "event_key": "repository_release:hashicorp-blog:4f3dbdb3b6ec:2026-11-20",
-      "canonical_key": "technology:infrastructure:terraform"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "repository_release",
-      "source": "HashiCorp Blog",
-      "title": "Building a secure foundation for AI on Kubernetes with HashiCorp Vault",
-      "event_key": "repository_release:hashicorp-blog:f5017604c3c9:2026-11-18",
-      "required_field_gaps": [
-        "repository",
-        "release_tag"
-      ]
-    },
-    {
-      "reason": "technology_proxy_canonical_key",
-      "event_model": "repository_release",
-      "source": "HashiCorp Blog",
-      "title": "Building a secure foundation for AI on Kubernetes with HashiCorp Vault",
-      "event_key": "repository_release:hashicorp-blog:f5017604c3c9:2026-11-18",
-      "canonical_key": "technology:infrastructure:terraform"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "repository_release",
-      "source": "Vercel Blog",
-      "title": "Vercel Functions now support request bodies up to 20MiB",
-      "event_key": "repository_release:vercel-blog:c101e9e83286:2026-11-20",
+      "title": "Vercel Connect adds a managed AWS connector",
+      "event_key": "repository_release:vercel-blog:d103f00c5a5c:2026-11-30",
       "required_field_gaps": [
         "repository",
         "release_tag"
@@ -7774,16 +8838,16 @@
       "reason": "technology_proxy_canonical_key",
       "event_model": "repository_release",
       "source": "Vercel Blog",
-      "title": "Vercel Functions now support request bodies up to 20MiB",
-      "event_key": "repository_release:vercel-blog:c101e9e83286:2026-11-20",
+      "title": "Vercel Connect adds a managed AWS connector",
+      "event_key": "repository_release:vercel-blog:d103f00c5a5c:2026-11-30",
       "canonical_key": "technology:javascript:vercel"
     },
     {
       "reason": "missing_required_fields",
       "event_model": "repository_release",
       "source": "Vercel Blog",
-      "title": "Vercel Drives adds CLI commands and standalone SDKs",
-      "event_key": "repository_release:vercel-blog:d9b458c2e0f2:2026-11-23",
+      "title": "Vercel Sandbox adds session lifecycle webhooks",
+      "event_key": "repository_release:vercel-blog:9cca5721f0cb:2026-11-30",
       "required_field_gaps": [
         "repository",
         "release_tag"
@@ -7793,118 +8857,8 @@
       "reason": "technology_proxy_canonical_key",
       "event_model": "repository_release",
       "source": "Vercel Blog",
-      "title": "Vercel Drives adds CLI commands and standalone SDKs",
-      "event_key": "repository_release:vercel-blog:d9b458c2e0f2:2026-11-23",
-      "canonical_key": "technology:npm:install"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "repository_release",
-      "source": "Vercel Blog",
-      "title": "Vercel completes ISO/IEC 42001:2023 certification",
-      "event_key": "repository_release:vercel-blog:5d8c2d4105fd:2026-11-20",
-      "required_field_gaps": [
-        "repository",
-        "release_tag"
-      ]
-    },
-    {
-      "reason": "technology_proxy_canonical_key",
-      "event_model": "repository_release",
-      "source": "Vercel Blog",
-      "title": "Vercel completes ISO/IEC 42001:2023 certification",
-      "event_key": "repository_release:vercel-blog:5d8c2d4105fd:2026-11-20",
-      "canonical_key": "technology:javascript:vercel"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "repository_release",
-      "source": "Vercel Blog",
-      "title": "Vercel Billing CLI is now available",
-      "event_key": "repository_release:vercel-blog:2510f3b7e9af:2026-11-19",
-      "required_field_gaps": [
-        "repository"
-      ]
-    },
-    {
-      "reason": "technology_proxy_canonical_key",
-      "event_model": "repository_release",
-      "source": "Vercel Blog",
-      "title": "Vercel Billing CLI is now available",
-      "event_key": "repository_release:vercel-blog:2510f3b7e9af:2026-11-19",
-      "canonical_key": "technology:javascript:vercel"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "repository_release",
-      "source": "Vercel Blog",
-      "title": "Inkling 2 Mini now available on AI Gateway",
-      "event_key": "repository_release:vercel-blog:2f9bf4596a53:2026-11-24",
-      "required_field_gaps": [
-        "repository"
-      ]
-    },
-    {
-      "reason": "technology_proxy_canonical_key",
-      "event_model": "repository_release",
-      "source": "Vercel Blog",
-      "title": "Inkling 2 Mini now available on AI Gateway",
-      "event_key": "repository_release:vercel-blog:2f9bf4596a53:2026-11-24",
-      "canonical_key": "technology:javascript:vercel"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "repository_release",
-      "source": "Vercel Blog",
-      "title": "Delete a run's data on demand in Workflow SDK",
-      "event_key": "repository_release:vercel-blog:f7ab3d0b9446:2026-11-24",
-      "required_field_gaps": [
-        "repository"
-      ]
-    },
-    {
-      "reason": "technology_proxy_canonical_key",
-      "event_model": "repository_release",
-      "source": "Vercel Blog",
-      "title": "Delete a run's data on demand in Workflow SDK",
-      "event_key": "repository_release:vercel-blog:f7ab3d0b9446:2026-11-24",
-      "canonical_key": "technology:javascript:vercel"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "repository_release",
-      "source": "Vercel Blog",
-      "title": "Choose AI Gateway providers by headquarters country",
-      "event_key": "repository_release:vercel-blog:0c5f08836436:2026-11-23",
-      "required_field_gaps": [
-        "repository",
-        "release_tag"
-      ]
-    },
-    {
-      "reason": "technology_proxy_canonical_key",
-      "event_model": "repository_release",
-      "source": "Vercel Blog",
-      "title": "Choose AI Gateway providers by headquarters country",
-      "event_key": "repository_release:vercel-blog:0c5f08836436:2026-11-23",
-      "canonical_key": "technology:javascript:vercel"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "repository_release",
-      "source": "Vercel Blog",
-      "title": "Catch missing feature flags before they reach production",
-      "event_key": "repository_release:vercel-blog:d6c624b00578:2026-11-23",
-      "required_field_gaps": [
-        "repository"
-      ]
-    },
-    {
-      "reason": "technology_proxy_canonical_key",
-      "event_model": "repository_release",
-      "source": "Vercel Blog",
-      "title": "Catch missing feature flags before they reach production",
-      "event_key": "repository_release:vercel-blog:d6c624b00578:2026-11-23",
+      "title": "Vercel Sandbox adds session lifecycle webhooks",
+      "event_key": "repository_release:vercel-blog:9cca5721f0cb:2026-11-30",
       "canonical_key": "technology:javascript:vercel"
     }
   ],
@@ -7946,6 +8900,6 @@
     "[r/rust] robots_disallowed: https://www.reddit.com/r/rust/.rss",
     "[r/golang] robots_disallowed: https://www.reddit.com/r/golang/.rss",
     "[r/Python] robots_disallowed: https://www.reddit.com/r/Python/.rss",
-    "Freshness filter: removed 805 articles older than 14 days"
+    "Freshness filter: removed 815 articles older than 14 days"
   ]
 }
